@@ -1,5 +1,5 @@
 {
- "snapshotDate": "2026-11-27",
+ "snapshotDate": "2026-11-28",
  "people": [
   {
    "name": "Anshul Bhargava",
@@ -620,25 +620,6 @@
      "assignee": "Anshul Bhargava",
      "spentHours": 0.0,
      "logs": []
-    },
-    {
-     "key": "AFVU-233",
-     "project": "AFVU",
-     "summary": "[Backend] GPU as a Service catalog item, with the offer and quote routes its configuration page uses",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-23",
-     "resolved": "2026-10-27",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 1.5,
-     "logs": [
-      [
-       "2026-10-29",
-       1.5
-      ]
-     ]
     },
     {
      "key": "AFVU-239",
@@ -10253,18 +10234,6 @@
      "assignee": "Yash Janeshwar"
     },
     {
-     "key": "AFVU-137",
-     "project": "AFVU",
-     "summary": "[Frontend] Bring in the configurator pages, route and Express / Architect switch with the fallback",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-10-29",
-     "due": "2026-10-31",
-     "assignee": "Aman prakash"
-    },
-    {
      "key": "AFVU-138",
      "project": "AFVU",
      "summary": "Configurator test: pricing and option cases checked 30 Oct; order flows, idempotent load, fallback left",
@@ -10491,18 +10460,6 @@
      "resolved": "2026-11-05",
      "due": "2026-11-16",
      "assignee": "Yash Janeshwar"
-    },
-    {
-     "key": "AFVU-163",
-     "project": "AFVU",
-     "summary": "[Frontend] Portal test suite, strict type check, bundle budgets and accessibility fixes on the integrated code",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-10-29",
-     "due": "2026-10-30",
-     "assignee": "Aman prakash"
     },
     {
      "key": "AFVU-164",
@@ -10741,18 +10698,6 @@
      "statusCat": "done",
      "created": "2026-10-23",
      "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-233",
-     "project": "AFVU",
-     "summary": "[Backend] GPU as a Service catalog item, with the offer and quote routes its configuration page uses",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-23",
-     "resolved": "2026-10-27",
      "due": null,
      "assignee": "Anshul Bhargava"
     },
@@ -13443,18 +13388,6 @@
      "resolved": null,
      "due": null,
      "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "PULSE-11",
-     "project": "PULSE",
-     "summary": "04.03 — [Backend] Service health and dependency readiness",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-09-28",
-     "resolved": "2026-10-27",
-     "due": "2026-10-23",
-     "assignee": "Naveen Jangid"
     },
     {
      "key": "PULSE-110",
@@ -16817,42 +16750,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "PULSE-73",
-     "project": "PULSE",
-     "summary": "Define — [Backend] Service health and dependency readiness contract and acceptance",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-09-28",
-     "resolved": "2026-10-27",
-     "due": "2026-10-20",
-     "assignee": "Naveen Jangid"
-    },
-    {
-     "key": "PULSE-76",
-     "project": "PULSE",
-     "summary": "Implement — [Backend] Service health and dependency readiness",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-09-28",
-     "resolved": "2026-10-27",
-     "due": "2026-10-23",
-     "assignee": "Naveen Jangid"
-    },
-    {
-     "key": "PULSE-78",
-     "project": "PULSE",
-     "summary": "Verify — [Backend] Service health and dependency readiness with automated and failure-path tests",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-09-28",
-     "resolved": "2026-10-27",
-     "due": "2026-10-27",
-     "assignee": "Naveen Jangid"
-    },
-    {
      "key": "PULSE-8",
      "project": "PULSE",
      "summary": "EP08 — Governance, security, production qualification, and GA",
@@ -17225,30 +17122,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "UC-128",
-     "project": "UC",
-     "summary": "Design & technical spec — out-of-scope request detection rules",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-08-13",
-     "resolved": "2026-10-29",
-     "due": "2026-10-30",
-     "assignee": "Nareddy Shiva Prasad Reddy"
-    },
-    {
-     "key": "UC-129",
-     "project": "UC",
-     "summary": "Implementation — out-of-scope refusal & routing to human support",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-08-13",
-     "resolved": "2026-10-29",
-     "due": "2026-10-30",
-     "assignee": "Nareddy Shiva Prasad Reddy"
-    },
-    {
      "key": "UC-13",
      "project": "UC",
      "summary": "Extended Admin Analytics & LLM Model-Selection Control",
@@ -17259,18 +17132,6 @@
      "resolved": null,
      "due": "2027-04-18",
      "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "UC-130",
-     "project": "UC",
-     "summary": "Integration & security review — no unauthorized action bypass check",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-08-13",
-     "resolved": "2026-10-29",
-     "due": "2026-10-30",
-     "assignee": "Nareddy Shiva Prasad Reddy"
     },
     {
      "key": "UC-131",
@@ -17654,18 +17515,6 @@
      "created": "2026-08-13",
      "resolved": "2026-11-23",
      "due": "2026-11-11",
-     "assignee": "Ankit Saxena"
-    },
-    {
-     "key": "UC-27",
-     "project": "UC",
-     "summary": "Internal knowledge-base ingestion — isolated, access-controlled index (conditional)",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-08-13",
-     "resolved": "2026-10-29",
-     "due": "2026-10-26",
      "assignee": "Ankit Saxena"
     },
     {
