@@ -1,5 +1,5 @@
 {
- "snapshotDate": "2026-11-28",
+ "snapshotDate": "2026-11-29",
  "people": [
   {
    "name": "Anshul Bhargava",
@@ -1188,48 +1188,6 @@
      ]
     },
     {
-     "key": "AFVU-337",
-     "project": "AFVU",
-     "summary": "[Backend] CRM: asset map, collector per subscription and stream token for the live DSX feed, with mapping guards",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
-     "key": "AFVU-338",
-     "project": "AFVU",
-     "summary": "[Frontend] Interactive View reads the live DSX stream, down to server and GPU, with the CRM poll as fallback",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
-     "key": "AFVU-339",
-     "project": "AFVU",
-     "summary": "[Backend] dsx-collector: DSX Event Bus and GPU readings into the Portal stream, the CRM and VictoriaMetrics",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
      "key": "AFVU-341",
      "project": "AFVU",
      "summary": "Live DSX telemetry: running on AppTest with simulated data; real site left",
@@ -1304,48 +1262,6 @@
      "project": "AFVU",
      "summary": "NVIDIA DSX POD as a new platform under Modular and Nuclear, built to the Vera Rubin NVL72 RA: built, checked and pushed (30 Oct)",
      "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
-     "key": "AFVU-349",
-     "project": "AFVU",
-     "summary": "[Backend] CRM: change-set loader adds new platforms by copy, DSX POD change set as drafts, platform guard in quote and order check",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
-     "key": "AFVU-350",
-     "project": "AFVU",
-     "summary": "[Frontend] Architect configurator shows DSX POD as a container model: own name, platform card price from the container, CRM pictures",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
-     "key": "AFVU-351",
-     "project": "AFVU",
-     "summary": "[Data] DSX POD decisions, RA sizing and sources, and product pictures on the CDN",
-     "type": "Subtask",
      "status": "Done",
      "statusCat": "done",
      "created": "2026-10-30",
@@ -10198,18 +10114,6 @@
      "assignee": "Yash Janeshwar"
     },
     {
-     "key": "AFVU-134",
-     "project": "AFVU",
-     "summary": "[Frontend] Portal inventory, regenerated patch and dependency check",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-10-29",
-     "due": "2026-10-31",
-     "assignee": "Aman prakash"
-    },
-    {
      "key": "AFVU-135",
      "project": "AFVU",
      "summary": "[Test] Test strategy, environments, accounts and data for the integration",
@@ -10258,18 +10162,6 @@
      "assignee": "Yash Janeshwar"
     },
     {
-     "key": "AFVU-140",
-     "project": "AFVU",
-     "summary": "[Frontend] Read factory-config and probe-access; behaviour when they fail",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-10-30",
-     "due": "2026-10-31",
-     "assignee": "Ankit Sharma"
-    },
-    {
      "key": "AFVU-141",
      "project": "AFVU",
      "summary": "[Test] factory-config and probe-access: isolation, allow-list, billing rule, failure states",
@@ -10292,18 +10184,6 @@
      "resolved": "2026-11-02",
      "due": "2026-11-16",
      "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-143",
-     "project": "AFVU",
-     "summary": "[Frontend] Bring in the new page, switch, fallback, access rules and deep links",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-10-30",
-     "due": "2026-10-28",
-     "assignee": "Ankit Sharma"
     },
     {
      "key": "AFVU-144",
@@ -10330,18 +10210,6 @@
      "assignee": "Yash Janeshwar"
     },
     {
-     "key": "AFVU-146",
-     "project": "AFVU",
-     "summary": "[Frontend] Bring in the Interactive View, dependencies, chunks and size budgets",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-10-30",
-     "due": "2026-10-30",
-     "assignee": "Ankit Sharma"
-    },
-    {
      "key": "AFVU-147",
      "project": "AFVU",
      "summary": "Interactive View test: RA builds and 3D hall checked 4 Nov; probes, tickets, performance, keyboard, phone left",
@@ -10364,18 +10232,6 @@
      "resolved": "2026-11-04",
      "due": "2026-11-16",
      "assignee": "Yash Janeshwar"
-    },
-    {
-     "key": "AFVU-149",
-     "project": "AFVU",
-     "summary": "[Frontend] Bring in the registry ids on the page",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-10-30",
-     "due": "2026-10-31",
-     "assignee": "Aman prakash"
     },
     {
      "key": "AFVU-150",
@@ -11086,18 +10942,6 @@
      "assignee": "Ankit Sharma"
     },
     {
-     "key": "AFVU-304",
-     "project": "AFVU",
-     "summary": "[QA] End-to-end test of GPU as a Service teardown against a real Rafay organization",
-     "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
-     "created": "2026-10-29",
-     "resolved": null,
-     "due": "2026-11-16",
-     "assignee": "r.jaiswal"
-    },
-    {
      "key": "AFVU-305",
      "project": "AFVU",
      "summary": "[Backend] Overage line for GPU-hours above the Pay as you go minimum on the next monthly invoice",
@@ -11122,18 +10966,6 @@
      "assignee": "Ankit Sharma"
     },
     {
-     "key": "AFVU-307",
-     "project": "AFVU",
-     "summary": "[QA] Test the GPU-hours overage on a test invoice and the Usage tab",
-     "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
-     "created": "2026-10-29",
-     "resolved": null,
-     "due": "2026-11-16",
-     "assignee": "r.jaiswal"
-    },
-    {
      "key": "AFVU-308",
      "project": "AFVU",
      "summary": "[Backend] GPU alert condition and templates in the notification service, then switch alert notifications on",
@@ -11156,18 +10988,6 @@
      "resolved": "2026-11-17",
      "due": "2026-11-15",
      "assignee": "Aman prakash"
-    },
-    {
-     "key": "AFVU-310",
-     "project": "AFVU",
-     "summary": "[QA] Test GPU alert notifications: one alert, one e-mail and one in-app message",
-     "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
-     "created": "2026-10-29",
-     "resolved": null,
-     "due": "2026-11-16",
-     "assignee": "r.jaiswal"
     },
     {
      "key": "AFVU-311",
@@ -11434,42 +11254,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "AFVU-337",
-     "project": "AFVU",
-     "summary": "[Backend] CRM: asset map, collector per subscription and stream token for the live DSX feed, with mapping guards",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-338",
-     "project": "AFVU",
-     "summary": "[Frontend] Interactive View reads the live DSX stream, down to server and GPU, with the CRM poll as fallback",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-339",
-     "project": "AFVU",
-     "summary": "[Backend] dsx-collector: DSX Event Bus and GPU readings into the Portal stream, the CRM and VictoriaMetrics",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
      "key": "AFVU-340",
      "project": "AFVU",
      "summary": "Test: simulated live feed checked; cross-customer, stale and fallback cases left",
@@ -11570,42 +11354,6 @@
      "project": "AFVU",
      "summary": "NVIDIA DSX POD as a new platform under Modular and Nuclear, built to the Vera Rubin NVL72 RA: built, checked and pushed (30 Oct)",
      "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-349",
-     "project": "AFVU",
-     "summary": "[Backend] CRM: change-set loader adds new platforms by copy, DSX POD change set as drafts, platform guard in quote and order check",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-350",
-     "project": "AFVU",
-     "summary": "[Frontend] Architect configurator shows DSX POD as a container model: own name, platform card price from the container, CRM pictures",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-351",
-     "project": "AFVU",
-     "summary": "[Data] DSX POD decisions, RA sizing and sources, and product pictures on the CDN",
-     "type": "Subtask",
      "status": "Done",
      "statusCat": "done",
      "created": "2026-10-30",
@@ -13256,18 +13004,6 @@
      "resolved": null,
      "due": null,
      "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "PULSE-10",
-     "project": "PULSE",
-     "summary": "03.02 — [DevOps] On-Prem Production Deployment and Configuration",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-09-28",
-     "resolved": "2026-10-30",
-     "due": "2026-10-23",
-     "assignee": "Naveen Jangid"
     },
     {
      "key": "PULSE-100",
@@ -17156,54 +16892,6 @@
      "resolved": null,
      "due": "2027-06-27",
      "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "UC-140",
-     "project": "UC",
-     "summary": "Design & technical spec — canned response templates & routing rules",
-     "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
-     "created": "2026-08-13",
-     "resolved": null,
-     "due": "2026-11-10",
-     "assignee": "Ankit Saxena"
-    },
-    {
-     "key": "UC-141",
-     "project": "UC",
-     "summary": "Implementation — canned response library & handoff routing",
-     "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
-     "created": "2026-08-13",
-     "resolved": null,
-     "due": "2026-11-11",
-     "assignee": "Ankit Saxena"
-    },
-    {
-     "key": "UC-142",
-     "project": "UC",
-     "summary": "Integration & security review — routing rule access control",
-     "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
-     "created": "2026-08-13",
-     "resolved": null,
-     "due": "2026-11-12",
-     "assignee": "Ankit Saxena"
-    },
-    {
-     "key": "UC-143",
-     "project": "UC",
-     "summary": "QA & validation — canned response & routing test pass",
-     "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
-     "created": "2026-08-13",
-     "resolved": null,
-     "due": "2026-11-13",
-     "assignee": "Ankit Saxena"
     },
     {
      "key": "UC-148",
