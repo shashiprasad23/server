@@ -1,5 +1,5 @@
 {
- "snapshotDate": "2026-11-29",
+ "snapshotDate": "2026-11-30",
  "people": [
   {
    "name": "Anshul Bhargava",
@@ -3613,11 +3613,15 @@
      "resolved": "2026-11-19",
      "due": null,
      "assignee": "Anshul Bhargava",
-     "spentHours": 1.0,
+     "spentHours": 2.17,
      "logs": [
       [
        "2026-11-25",
        1.0
+      ],
+      [
+       "2026-11-30",
+       1.17
       ]
      ]
     },
@@ -3931,8 +3935,13 @@
      "resolved": "2026-11-22",
      "due": "2026-11-20",
      "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
+     "spentHours": 1.0,
+     "logs": [
+      [
+       "2026-11-30",
+       1.0
+      ]
+     ]
     },
     {
      "key": "AFVU-531",
@@ -16882,6 +16891,102 @@
      "assignee": "Nareddy Shiva Prasad Reddy"
     },
     {
+     "key": "UC-132",
+     "project": "UC",
+     "summary": "Design & technical spec — enquiry analytics event schema",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Ankit Saxena"
+    },
+    {
+     "key": "UC-133",
+     "project": "UC",
+     "summary": "Implementation — enquiry analytics & content-gap dashboard",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Ankit Saxena"
+    },
+    {
+     "key": "UC-134",
+     "project": "UC",
+     "summary": "Integration & security review — enquiry analytics data access",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Ankit Saxena"
+    },
+    {
+     "key": "UC-135",
+     "project": "UC",
+     "summary": "QA & validation — content-gap closure workflow test pass",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Ankit Saxena"
+    },
+    {
+     "key": "UC-136",
+     "project": "UC",
+     "summary": "Design & technical spec — journey-view timeline UI wireframe",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Ankit Saxena"
+    },
+    {
+     "key": "UC-137",
+     "project": "UC",
+     "summary": "Implementation — journey-view timeline build",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Ankit Saxena"
+    },
+    {
+     "key": "UC-138",
+     "project": "UC",
+     "summary": "Integration & security review — journey-view PII minimisation",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Ankit Saxena"
+    },
+    {
+     "key": "UC-139",
+     "project": "UC",
+     "summary": "QA & validation — journey-view chronology testing",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Ankit Saxena"
+    },
+    {
      "key": "UC-14",
      "project": "UC",
      "summary": "Internal Knowledge Base & Kimi K3 Deployment (Conditional)",
@@ -16892,6 +16997,54 @@
      "resolved": null,
      "due": "2027-06-27",
      "assignee": "Anshul Bhargava"
+    },
+    {
+     "key": "UC-144",
+     "project": "UC",
+     "summary": "Design & technical spec — USP support boundary rules",
+     "type": "Subtask",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Nareddy Shiva Prasad Reddy"
+    },
+    {
+     "key": "UC-145",
+     "project": "UC",
+     "summary": "Implementation — account-specific boundary detection & handoff-ready messaging",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Nareddy Shiva Prasad Reddy"
+    },
+    {
+     "key": "UC-146",
+     "project": "UC",
+     "summary": "Integration & security review — no account data leakage in deflection",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Nareddy Shiva Prasad Reddy"
+    },
+    {
+     "key": "UC-147",
+     "project": "UC",
+     "summary": "QA & validation — support boundary & handoff readiness test pass",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2027-03-31",
+     "assignee": "Nareddy Shiva Prasad Reddy"
     },
     {
      "key": "UC-148",
@@ -16946,7 +17099,7 @@
      "project": "UC",
      "summary": "Design & technical spec — agent-side relay reliability design",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
@@ -16958,7 +17111,7 @@
      "project": "UC",
      "summary": "Implementation — agent-side conversation relay build",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
@@ -16970,7 +17123,7 @@
      "project": "UC",
      "summary": "Integration & security review — relay message integrity check",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
@@ -16982,7 +17135,7 @@
      "project": "UC",
      "summary": "QA & validation — live relay latency and reliability testing",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
@@ -17054,7 +17207,7 @@
      "project": "UC",
      "summary": "Compliance-first gate — pre-dispatch enforcement ahead of every agent",
      "type": "Story",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-09-03",
      "resolved": null,
@@ -17138,7 +17291,7 @@
      "project": "UC",
      "summary": "Design & technical spec — compliance gate pre-dispatch architecture",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-09-03",
      "resolved": null,
@@ -17150,7 +17303,7 @@
      "project": "UC",
      "summary": "Implementation — migrate compliance logic out of RAG classify()",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-09-03",
      "resolved": null,
@@ -17162,7 +17315,7 @@
      "project": "UC",
      "summary": "Implementation — wire booking/RFQ/quote/account-tool agents to the gate",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-09-03",
      "resolved": null,
@@ -17174,7 +17327,7 @@
      "project": "UC",
      "summary": "Integration & security review — bypass-resistance regression & latency review",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-09-03",
      "resolved": null,
@@ -17186,7 +17339,7 @@
      "project": "UC",
      "summary": "QA & validation — end-to-end compliance gate test pass",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-09-03",
      "resolved": null,
@@ -17314,6 +17467,18 @@
      "assignee": "Nareddy Shiva Prasad Reddy"
     },
     {
+     "key": "UC-58",
+     "project": "UC",
+     "summary": "USP support deflection — clear account-specific boundary & handoff readiness",
+     "type": "Story",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Nareddy Shiva Prasad Reddy"
+    },
+    {
      "key": "UC-59",
      "project": "UC",
      "summary": "Marketplace RFQ-intent prompt on bulk / pricing signals",
@@ -17350,6 +17515,18 @@
      "assignee": "Nareddy Shiva Prasad Reddy"
     },
     {
+     "key": "UC-67",
+     "project": "UC",
+     "summary": "Product/enquiry analytics & content-gap closure workflow",
+     "type": "Story",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Ankit Saxena"
+    },
+    {
      "key": "UC-68",
      "project": "UC",
      "summary": "Handoff queue canned responses & business-hours routing rules",
@@ -17378,11 +17555,23 @@
      "project": "UC",
      "summary": "Agent-side Teams handoff conversation experience",
      "type": "Story",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-11-30",
+     "assignee": "Ankit Saxena"
+    },
+    {
+     "key": "UC-71",
+     "project": "UC",
+     "summary": "Per-visitor journey view — chronological pages, intents & products",
+     "type": "Story",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
      "assignee": "Ankit Saxena"
     },
     {
