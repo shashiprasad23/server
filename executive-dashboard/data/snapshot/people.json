@@ -1,5 +1,5 @@
 {
- "snapshotDate": "2026-11-30",
+ "snapshotDate": "2026-12-01",
  "people": [
   {
    "name": "Anshul Bhargava",
@@ -16,7 +16,7 @@
      "resolved": "2026-11-12",
      "due": "2026-10-30",
      "assignee": "Anshul Bhargava",
-     "spentHours": 18.92,
+     "spentHours": 26.92,
      "logs": [
       [
        "2026-10-22",
@@ -61,6 +61,14 @@
       [
        "2026-11-26",
        0.5
+      ],
+      [
+       "2026-11-30",
+       4.0
+      ],
+      [
+       "2026-12-01",
+       4.0
       ]
      ]
     },
@@ -136,11 +144,19 @@
      "resolved": "2026-11-12",
      "due": "2026-10-30",
      "assignee": "Anshul Bhargava",
-     "spentHours": 0.5,
+     "spentHours": 5.5,
      "logs": [
       [
        "2026-10-26",
        0.5
+      ],
+      [
+       "2026-11-30",
+       2.0
+      ],
+      [
+       "2026-12-01",
+       3.0
       ]
      ]
     },
@@ -264,8 +280,13 @@
      "resolved": "2026-11-12",
      "due": "2026-10-30",
      "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
+     "spentHours": 3.5,
+     "logs": [
+      [
+       "2026-11-30",
+       3.5
+      ]
+     ]
     },
     {
      "key": "AFVU-166",
@@ -1230,20 +1251,6 @@
      "logs": []
     },
     {
-     "key": "AFVU-344",
-     "project": "AFVU",
-     "summary": "[Backend] Create the dsx-collector repo, push it, and run it with VictoriaMetrics on the AppTest server",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-11-01",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
      "key": "AFVU-345",
      "project": "AFVU",
      "summary": "Data: real site DSX route and credentials needed from the site and NVIDIA",
@@ -1294,34 +1301,6 @@
      "statusCat": "done",
      "created": "2026-10-30",
      "resolved": "2026-11-12",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
-     "key": "AFVU-354",
-     "project": "AFVU",
-     "summary": "[Backend] Merge feature/dsx-pod into next-be v3, deploy the CRM to AppTest and load the DSX POD change set",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-11-01",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
-     "key": "AFVU-355",
-     "project": "AFVU",
-     "summary": "[Frontend] Merge feature/dsx-pod into NEXT-V3 and deploy the Portal to AppTest",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-11-01",
      "due": null,
      "assignee": "Anshul Bhargava",
      "spentHours": 0.0,
@@ -1393,7 +1372,7 @@
      "resolved": "2026-11-12",
      "due": "2026-11-13",
      "assignee": "Anshul Bhargava",
-     "spentHours": 16.0,
+     "spentHours": 19.0,
      "logs": [
       [
        "2026-11-02",
@@ -1430,6 +1409,10 @@
       [
        "2026-11-26",
        4.0
+      ],
+      [
+       "2026-11-30",
+       3.0
       ]
      ]
     },
@@ -3585,8 +3568,13 @@
      "resolved": "2026-11-19",
      "due": null,
      "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
+     "spentHours": 1.0,
+     "logs": [
+      [
+       "2026-12-01",
+       1.0
+      ]
+     ]
     },
     {
      "key": "AFVU-509",
@@ -3599,8 +3587,13 @@
      "resolved": "2026-11-19",
      "due": null,
      "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
+     "spentHours": 1.0,
+     "logs": [
+      [
+       "2026-12-01",
+       1.0
+      ]
+     ]
     },
     {
      "key": "AFVU-510",
@@ -10931,10 +10924,10 @@
      "project": "AFVU",
      "summary": "[Frontend] GPU as a Service page shows the ended state and the data-deletion date",
      "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "Done",
+     "statusCat": "done",
      "created": "2026-10-29",
-     "resolved": null,
+     "resolved": "2026-12-01",
      "due": "2026-11-15",
      "assignee": "Aman prakash"
     },
@@ -11311,18 +11304,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "AFVU-344",
-     "project": "AFVU",
-     "summary": "[Backend] Create the dsx-collector repo, push it, and run it with VictoriaMetrics on the AppTest server",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-11-01",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
      "key": "AFVU-345",
      "project": "AFVU",
      "summary": "Data: real site DSX route and credentials needed from the site and NVIDIA",
@@ -11391,30 +11372,6 @@
      "statusCat": "done",
      "created": "2026-10-30",
      "resolved": "2026-11-12",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-354",
-     "project": "AFVU",
-     "summary": "[Backend] Merge feature/dsx-pod into next-be v3, deploy the CRM to AppTest and load the DSX POD change set",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-11-01",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-355",
-     "project": "AFVU",
-     "summary": "[Frontend] Merge feature/dsx-pod into NEXT-V3 and deploy the Portal to AppTest",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-11-01",
      "due": null,
      "assignee": "Anshul Bhargava"
     },
@@ -16999,6 +16956,54 @@
      "assignee": "Anshul Bhargava"
     },
     {
+     "key": "UC-140",
+     "project": "UC",
+     "summary": "Design & technical spec — canned response templates & routing rules",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Ankit Saxena"
+    },
+    {
+     "key": "UC-141",
+     "project": "UC",
+     "summary": "Implementation — canned response library & handoff routing",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Ankit Saxena"
+    },
+    {
+     "key": "UC-142",
+     "project": "UC",
+     "summary": "Integration & security review — routing rule access control",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Ankit Saxena"
+    },
+    {
+     "key": "UC-143",
+     "project": "UC",
+     "summary": "QA & validation — canned response & routing test pass",
+     "type": "Subtask",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-15",
+     "assignee": "Ankit Saxena"
+    },
+    {
      "key": "UC-144",
      "project": "UC",
      "summary": "Design & technical spec — USP support boundary rules",
@@ -17015,8 +17020,8 @@
      "project": "UC",
      "summary": "Implementation — account-specific boundary detection & handoff-ready messaging",
      "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-12-15",
@@ -17535,7 +17540,7 @@
      "statusCat": "new",
      "created": "2026-08-13",
      "resolved": null,
-     "due": "2026-11-13",
+     "due": "2026-12-15",
      "assignee": "Ankit Saxena"
     },
     {
