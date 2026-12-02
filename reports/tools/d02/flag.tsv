@@ -1,0 +1,43 @@
+DUE	AFVU-214	In Progress	Anshul Bhargava	2026-10-30	AFVU-207			GPU as a Service hardening, quality gates and release: reconciliation, security tests, runbook, switch-on plan
+DUE	AFVU-259	In Progress	Anshul Bhargava	2026-11-16	AFVU-207			GPU as a Service: teardown when a subscription is cancelled or expires (30-day data window)
+DUE	AFVU-260	In Progress	Anshul Bhargava	2026-11-16	AFVU-207			GPU as a Service: invoice GPU-hours above the Pay as you go minimum on the next monthly invoice
+DUE	AFVU-261	In Progress	Aman prakash	2026-11-16	AFVU-207			GPU as a Service: notification template for new GPU alerts, then turn alert notifications on
+DUE	AFVU-262	In Progress	Anshul Bhargava	2026-11-16	AFVU-207			GPU as a Service: record Rafay sign-in events for the GPU page's Activity tab
+DUE	AFVU-352	In Progress	Anshul Bhargava	2026-11-13	AFVU-121			NVIDIA DSX POD: live on AppTest at a $1M test price; real price, QA and later rule sync left
+DUE	AFVU-487	In Progress	r.jaiswal	2026-11-30				General
+DUE	AFVU-497	In Review	r.jaiswal	2026-11-30				Meeting Accept/Decline Notifications and Emails Are Not Received by the Meeting Organizer
+DUE	AFVU-498	In Review	r.jaiswal	2026-11-30				Meeting Cancellation and Rescheduling Emails/Notifications Are Not Received by Invitees
+DUE	AFVU-505	Dependent	Ankit Sharma	2026-11-30				[S2][P2] Join Meeting Button Is Missing in Meeting Update and Booking Emails
+DUE	UC-59	UAT	Ankit Saxena	2026-11-30	UC-8			Marketplace RFQ-intent prompt on bulk / pricing signals
+DUE	UC-70	In Dev	Ankit Saxena	2026-11-30	UC-11			Agent-side Teams handoff conversation experience
+DUE	UC-45	UAT	Ankit Saxena	2026-11-04	UC-23			Implementation — in-chat RFQ flow & CRM integration
+DUE	UC-46	UAT	Ankit Saxena	2026-11-13	UC-23			QA & validation — RFQ CRM record creation & confirmation reliability
+DUE	UC-88	UAT	Ankit Saxena	2026-11-11	UC-23			Design & technical spec — live-join transcript continuity
+DUE	UC-89	UAT	Ankit Saxena	2026-11-13	UC-23			Integration & security review — dashboard-to-Teams join handshake
+DUE	UC-409	UAT	Ankit Saxena	2026-11-03	UC-408			Implementation — CSM Teams Admin Dashboard APIs
+DUE	UC-410	UAT	Ankit Saxena	2026-11-05	UC-408			QA & validation — CSM Teams Admin Dashboard API functionality & reliability
+DUE	UC-411	UAT	Ankit Saxena	2026-11-04	UC-408			Design & technical spec — CSM Teams Admin Dashboard API architecture & contracts
+DUE	UC-412	UAT	Ankit Saxena	2026-11-06	UC-408			Integration & security review — CSM Teams Admin Dashboard authentication & access control
+DUE	UC-170	In Dev	Nareddy Shiva Prasad Reddy	2026-11-30	UC-9			Identity & Authorization Gateway — structural tool-registry enforcement
+DUE	UC-174	In Dev	Nareddy Shiva Prasad Reddy	2026-11-30	UC-8			Compliance-first gate — pre-dispatch enforcement ahead of every agent
+DUE	UC-434	IN PROGRESS	Nareddy Shiva Prasad Reddy	2026-11-30				[Chatbot] Duplicate Thank-You Message Displayed After Agent Handoff Consent
+DUE	ID-783	In Progress	Ankit Sharma	2026-11-30				Verify Identity → Azure B2C Emails Do Not Contain Any Rewards References
+DUE	MR-1467	Ready for Prod	Kunal Jangid	2026-11-13				[Prod] Chatbot – Product card alignment issue in maximized view after clicking Allow
+DUE	MR-1498	In Progress	Kunal Jangid	2026-11-30				Reduce Client-Side JavaScript on uvation.com to Improve LCP and INP (marketing-fe)
+DUE	MR-1504	In Progress	Kunal Jangid	2026-11-30				Optimize Images and Media to Improve LCP (marketing-fe)
+DUE	MR-1510	In Progress	Kunal Jangid	2026-11-30				Improve SonarCloud Integration and Static Code Analysis (marketing-fe)
+DUE	MR-1556	In Progress	Kunal Jangid	2026-11-30				Design Implementation and Continuous UI Updates Based on Figma and Business Team Feedback
+DUE	MR-1565	UAT Testing	Kunal Jangid	2026-11-30				Dev > [Kemi] UI Issues Identified During Responsive Testing – Content, Background Image & Alignment
+DUE	MR-1571	UAT Testing	Kunal Jangid	2026-11-30				Dev > Issues Identified During Testing of Design Implementation (MR-1556)
+DUE	MR-1488	Ready for Prod	Vishnu kumar yadav	2026-11-30				Harden uvation-cms REST APIs - close public data-leak and abuse vectors
+DUE	MR-1570	Ready for Prod	Vishnu kumar yadav	2026-11-25				[Partners Page] Update Content Formatting and Section 2 Headings as per Figma
+DUE	MR-1631	Ready for Prod	Vishnu kumar yadav	2026-11-30				Match footer API with updated footer design
+DUE	MT-1793	In Progress	Naman Bapna	2026-11-30				General
+DUE	MT-1795	In Progress	shubham kuchwar	2026-11-30				Remove the Mirasvit dependency for Store Credit and RMA and build both in-house
+DUE	MT-1822	Ready For Prod	Naveen Jangid	2026-11-30				Magento Sales Dashboard (Quotes & Orders + Quick Links) and third-party module cleanup
+DUE	USP-3784	TODO	Cășvan Marcel	2026-11-30	USP-4280			Enable Recuring Billing Cycles Job
+DUE	USP-4073	TODO	Cășvan Marcel	2026-11-30	USP-3491			owner and customer_id diverge on existing subscriptions
+DUE	USP-4231	TODO	Cășvan Marcel	2026-11-30				[S1][P1] USP Document API Returns 502 Error on Initial Request and Works After Retry
+DUE	USP-4279	TODO	Cășvan Marcel	2026-11-30	USP-4267			SUB-04 – Improved user onboarding steps
+DUE	USP-4304	TODO	Silviu Oltean	2026-11-30	USP-3915			CH-53 – Teams activity-feed notifications for engineers
+DUE	USP-4334	TODO	Silviu Oltean	2026-11-30	USP-3915			SH-07 – SLA targets, display and breach alerts
