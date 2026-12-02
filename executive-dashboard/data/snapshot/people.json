@@ -1,5 +1,5 @@
 {
- "snapshotDate": "2026-12-01",
+ "snapshotDate": "2026-12-02",
  "people": [
   {
    "name": "Anshul Bhargava",
@@ -92,48 +92,6 @@
      ]
     },
     {
-     "key": "AFVU-129",
-     "project": "AFVU",
-     "summary": "Build plan updates feed and notifications (e-mail and in the app) through the existing notification service",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-10-27",
-     "due": "2026-10-30",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.5,
-     "logs": [
-      [
-       "2026-10-26",
-       0.5
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-130",
-     "project": "AFVU",
-     "summary": "Communication Hub: the build team contacts, quick message and the conversation with replies on the service page",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-10-27",
-     "due": "2026-10-30",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 3.0,
-     "logs": [
-      [
-       "2026-10-26",
-       0.5
-      ],
-      [
-       "2026-10-30",
-       2.5
-      ]
-     ]
-    },
-    {
      "key": "AFVU-132",
      "project": "AFVU",
      "summary": "Release: AppTest rollout done; switch order, Portal rollback and rehearsal left",
@@ -161,25 +119,6 @@
      ]
     },
     {
-     "key": "AFVU-135",
-     "project": "AFVU",
-     "summary": "[Test] Test strategy, environments, accounts and data for the integration",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-02",
-     "due": "2026-10-30",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-11-02",
-       0.25
-      ]
-     ]
-    },
-    {
      "key": "AFVU-142",
      "project": "AFVU",
      "summary": "[Backend] Confirm every endpoint the new page calls on the updated CRM, with the same shape",
@@ -192,25 +131,6 @@
      "assignee": "Anshul Bhargava",
      "spentHours": 0.0,
      "logs": []
-    },
-    {
-     "key": "AFVU-150",
-     "project": "AFVU",
-     "summary": "[Test] Registry: creation once, freeze, backfill, ids, isolation",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-02",
-     "due": "2026-10-30",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-11-02",
-       0.25
-      ]
-     ]
     },
     {
      "key": "AFVU-152",
@@ -241,25 +161,6 @@
      "created": "2026-10-16",
      "resolved": "2026-11-12",
      "due": "2026-10-30",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-11-02",
-       0.25
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-159",
-     "project": "AFVU",
-     "summary": "[Backend] Roster: architects in a department and assigned to accounts; check the cost of the chat list route",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-02",
-     "due": "2026-10-25",
      "assignee": "Anshul Bhargava",
      "spentHours": 0.25,
      "logs": [
@@ -315,29 +216,6 @@
      "assignee": "Anshul Bhargava",
      "spentHours": 0.0,
      "logs": []
-    },
-    {
-     "key": "AFVU-185",
-     "project": "AFVU",
-     "summary": "[Backend] [Frontend] Release branch on both v3 repos and the developer kit: local setup with the UAT database copy, working rules and Jira process",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-19",
-     "resolved": "2026-11-02",
-     "due": "2026-10-30",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 2.0,
-     "logs": [
-      [
-       "2026-10-21",
-       1.5
-      ],
-      [
-       "2026-10-26",
-       0.5
-      ]
-     ]
     },
     {
      "key": "AFVU-191",
@@ -426,44 +304,6 @@
      "logs": []
     },
     {
-     "key": "AFVU-208",
-     "project": "AFVU",
-     "summary": "CRM foundation for GPU as a Service: an isolated gpu_cloud app with its own tables, switch and Rafay client",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-22",
-     "resolved": "2026-10-27",
-     "due": "2026-10-31",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.42,
-     "logs": [
-      [
-       "2026-10-23",
-       0.42
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-209",
-     "project": "AFVU",
-     "summary": "GPU as a Service in the catalog and its own configuration page on the Portal, ordered through the existing checkout",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-22",
-     "resolved": "2026-10-27",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.42,
-     "logs": [
-      [
-       "2026-10-23",
-       0.42
-      ]
-     ]
-    },
-    {
      "key": "AFVU-210",
      "project": "AFVU",
      "summary": "Provisioning: a paid GPU order becomes a Rafay organization, project and groups; pause and resume follow the subscription",
@@ -530,44 +370,6 @@
      ]
     },
     {
-     "key": "AFVU-212",
-     "project": "AFVU",
-     "summary": "GPU service page: instances, GPU telemetry, usage, alerts and activity from Rafay, with the Open GPU Console button",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-22",
-     "resolved": "2026-10-27",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.42,
-     "logs": [
-      [
-       "2026-10-23",
-       0.42
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-213",
-     "project": "AFVU",
-     "summary": "Usage: hourly GPU usage from Rafay, priced by the CRM and shown on the GPU page's Usage tab",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-22",
-     "resolved": "2026-10-27",
-     "due": "2026-10-23",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.42,
-     "logs": [
-      [
-       "2026-10-23",
-       0.42
-      ]
-     ]
-    },
-    {
      "key": "AFVU-214",
      "project": "AFVU",
      "summary": "GPU as a Service hardening, quality gates and release: reconciliation, security tests, runbook, switch-on plan",
@@ -629,20 +431,6 @@
      "logs": []
     },
     {
-     "key": "AFVU-229",
-     "project": "AFVU",
-     "summary": "[Backend] Record Rafay's sign-in events for the GPU page's Activity tab",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-23",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
      "key": "AFVU-239",
      "project": "AFVU",
      "summary": "[Backend] The build starts by itself when the deposit is confirmed, timed jobs, and payment holds that pause and resume GPUs",
@@ -660,39 +448,6 @@
        1.5
       ]
      ]
-    },
-    {
-     "key": "AFVU-241",
-     "project": "AFVU",
-     "summary": "[Backend] Signing in to the GPU console from the Portal: the single-use Launch ticket and the B2C claims call",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-23",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.75,
-     "logs": [
-      [
-       "2026-10-29",
-       0.75
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-242",
-     "project": "AFVU",
-     "summary": "[Backend + Frontend] Console role per team member, set by the owner on the GPU page",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-23",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
     },
     {
      "key": "AFVU-259",
@@ -798,25 +553,6 @@
      "logs": []
     },
     {
-     "key": "AFVU-271",
-     "project": "AFVU",
-     "summary": "[S2][P2] PDF API Returns 409 Conflict While Proposal Is Being Prepared",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-27",
-     "resolved": "2026-11-02",
-     "due": "2026-10-31",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-11-02",
-       0.25
-      ]
-     ]
-    },
-    {
      "key": "AFVU-277",
      "project": "AFVU",
      "summary": "Genesis orders refused with \"The design no longer matches its quantities\"",
@@ -836,328 +572,6 @@
       [
        "2026-11-26",
        1.0
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-283",
-     "project": "AFVU",
-     "summary": "[S3][P3] Storage Product Images Are Not Displayed in Configuration/Summary Section",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-11-02",
-     "due": "2026-10-31",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-11-02",
-       0.25
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-285",
-     "project": "AFVU",
-     "summary": "[S2][P2] Proposal Page on the Agreement Step Loads Slowly",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-10-28",
-       0.25
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-286",
-     "project": "AFVU",
-     "summary": "[S3][P3] Download Buttons Show No Loader While the File Is Being Generated",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-10-28",
-       0.25
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-287",
-     "project": "AFVU",
-     "summary": "[S3][P3] Uvation Logo and Confidential Mark Are Missing in Summary and Invoice PDFs",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.33,
-     "logs": [
-      [
-       "2026-10-28",
-       0.33
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-288",
-     "project": "AFVU",
-     "summary": "[S2][P2] Payment Page After Signing Shows the Old Summary Design",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.33,
-     "logs": [
-      [
-       "2026-10-28",
-       0.33
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-289",
-     "project": "AFVU",
-     "summary": "[S3][P3] Improper Text Alignment and Layout in Proposal Document",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.33,
-     "logs": [
-      [
-       "2026-10-28",
-       0.33
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-290",
-     "project": "AFVU",
-     "summary": "[S2][P2] Signature Is Missing in the Downloaded Signed Proposal and on the Staff CRM Proposal Tab",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.33,
-     "logs": [
-      [
-       "2026-10-28",
-       0.33
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-291",
-     "project": "AFVU",
-     "summary": "[S3][P3] Categories and Cards Run Together on the Architect Add-ons Step",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.33,
-     "logs": [
-      [
-       "2026-10-28",
-       0.33
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-292",
-     "project": "AFVU",
-     "summary": "[S3][P3] Payment Page Is Distorted on Phones and Tablets, Server Specs Are Missing and Date of Issue Differs from the PDF",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.33,
-     "logs": [
-      [
-       "2026-10-28",
-       0.33
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-293",
-     "project": "AFVU",
-     "summary": "[S3][P3] Downloaded Summary PDF Does Not Match the Summary Page Design",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.33,
-     "logs": [
-      [
-       "2026-10-28",
-       0.33
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-294",
-     "project": "AFVU",
-     "summary": "[S3][P3] Price Section Is Crowded and Misaligned in the Summary PDF and the Proposal",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.17,
-     "logs": [
-      [
-       "2026-10-28",
-       0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-295",
-     "project": "AFVU",
-     "summary": "[S2][P2] Downloaded Proposal Keeps Its Old Layout After a Release",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.33,
-     "logs": [
-      [
-       "2026-10-28",
-       0.33
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-296",
-     "project": "AFVU",
-     "summary": "[S2][P2] Changing the Network Design Shrinks the Factory (GB300 NVL72: 8 Racks Drop to 3)",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.33,
-     "logs": [
-      [
-       "2026-10-28",
-       0.33
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-297",
-     "project": "AFVU",
-     "summary": "Architect sizing follows the reference architecture: the CRM sizes each network design for the customer's GPU target",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 1.58,
-     "logs": [
-      [
-       "2026-10-28",
-       0.33
-      ],
-      [
-       "2026-10-29",
-       1.25
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-298",
-     "project": "AFVU",
-     "summary": "Design pictures (logos, backgrounds, banners, icons) come from the CDN, with a checked cache and bundled fallback",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.33,
-     "logs": [
-      [
-       "2026-10-28",
-       0.33
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-299",
-     "project": "AFVU",
-     "summary": "Our tests are part of the repo in the Portal, the CRM and the staff CRM, and run with upstream's",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
-     "key": "AFVU-300",
-     "project": "AFVU",
-     "summary": "Pact contract tests between the Portal, the staff CRM and the CRM, verified against the Pact Broker",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.5,
-     "logs": [
-      [
-       "2026-10-29",
-       0.5
       ]
      ]
     },
@@ -1188,25 +602,6 @@
      "assignee": "Anshul Bhargava",
      "spentHours": 0.0,
      "logs": []
-    },
-    {
-     "key": "AFVU-336",
-     "project": "AFVU",
-     "summary": "Live telemetry from NVIDIA DSX into the AI Factory hall, rack to server and GPU: built and checked locally (30 Oct)",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.5,
-     "logs": [
-      [
-       "2026-10-30",
-       0.5
-      ]
-     ]
     },
     {
      "key": "AFVU-341",
@@ -1259,20 +654,6 @@
      "statusCat": "done",
      "created": "2026-10-30",
      "resolved": "2026-11-12",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
-     "key": "AFVU-348",
-     "project": "AFVU",
-     "summary": "NVIDIA DSX POD as a new platform under Modular and Nuclear, built to the Vera Rubin NVL72 RA: built, checked and pushed (30 Oct)",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
      "due": null,
      "assignee": "Anshul Bhargava",
      "spentHours": 0.0,
@@ -1417,82 +798,6 @@
      ]
     },
     {
-     "key": "AFVU-362",
-     "project": "AFVU",
-     "summary": "[Backend] Merge feature/book-a-meeting into next-be v3 and deploy the CRM to AppTest with the meetings migrations, Graph keys and the sync job",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-11-02",
-       0.25
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-363",
-     "project": "AFVU",
-     "summary": "[Frontend] Merge feature/book-a-meeting into NEXT-V3 and deploy the Portal Meetings tab and booking dialog to AppTest",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-11-02",
-       0.25
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-364",
-     "project": "AFVU",
-     "summary": "[Frontend] Merge feature/book-a-meeting into NEXT-CRM-V3 and deploy the staff CRM Meetings screens to AppTest",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-11-02",
-       0.25
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-365",
-     "project": "AFVU",
-     "summary": "[Backend] Switch Book a Meeting on when an AI Factory or GPU as a Service contract is signed, and backfill signed subscriptions",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-11-02",
-       0.25
-      ]
-     ]
-    },
-    {
      "key": "AFVU-366",
      "project": "AFVU",
      "summary": "IT: limit the Graph app to roster mailboxes and set host hours (booking already works live on AppTest as of 11 Nov; only the directory list is refused, 403)",
@@ -1519,63 +824,6 @@
      "assignee": "Anshul Bhargava",
      "spentHours": 0.0,
      "logs": []
-    },
-    {
-     "key": "AFVU-372",
-     "project": "AFVU",
-     "summary": "[Backend] Follow the host's own calendar, let customers move a booked meeting, record who moved it, and write the minutes email in the meeting's time zone",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-11-02",
-       0.25
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-373",
-     "project": "AFVU",
-     "summary": "[Frontend] Portal: Move a booked meeting, show host cancelled and host moved meetings, \"Moved by\" on every move, clearer meeting rows",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-11-02",
-       0.25
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-374",
-     "project": "AFVU",
-     "summary": "[Frontend] Staff CRM: label meetings the host cancelled or moved in their calendar, and show who moved a meeting",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-11-02",
-       0.25
-      ]
-     ]
     },
     {
      "key": "AFVU-375",
@@ -9696,25 +8944,6 @@
      "logs": []
     },
     {
-     "key": "UP-41",
-     "project": "UP",
-     "summary": "Rafay SSO Integration",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-06",
-     "resolved": "2026-11-02",
-     "due": "2026-10-15",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.5,
-     "logs": [
-      [
-       "2026-10-06",
-       0.5
-      ]
-     ]
-    },
-    {
      "key": "USP-3795",
      "project": "USP",
      "summary": "GPU as a Service",
@@ -9972,18 +9201,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "AFVU-122",
-     "project": "AFVU",
-     "summary": "Integration plan: branch map, merge order, environments, switches and rollback for the CRM backend and the Portal",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-02",
-     "due": "2026-10-30",
-     "assignee": "Aman prakash"
-    },
-    {
      "key": "AFVU-123",
      "project": "AFVU",
      "summary": "AI Factory configurator (Express and Architect): CRM reference data and routes, and the Portal configuration page",
@@ -10056,30 +9273,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "AFVU-129",
-     "project": "AFVU",
-     "summary": "Build plan updates feed and notifications (e-mail and in the app) through the existing notification service",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-10-27",
-     "due": "2026-10-30",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-130",
-     "project": "AFVU",
-     "summary": "Communication Hub: the build team contacts, quick message and the conversation with replies on the service page",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-10-27",
-     "due": "2026-10-30",
-     "assignee": "Anshul Bhargava"
-    },
-    {
      "key": "AFVU-131",
      "project": "AFVU",
      "summary": "Quality gates and UAT sign-off for the integrated CRM backend and Portal",
@@ -10100,30 +9293,6 @@
      "statusCat": "done",
      "created": "2026-10-16",
      "resolved": "2026-11-12",
-     "due": "2026-10-30",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-133",
-     "project": "AFVU",
-     "summary": "[Backend] CRM inventory, branch map and merge order on the updated base",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-02",
-     "due": "2026-11-16",
-     "assignee": "Yash Janeshwar"
-    },
-    {
-     "key": "AFVU-135",
-     "project": "AFVU",
-     "summary": "[Test] Test strategy, environments, accounts and data for the integration",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-02",
      "due": "2026-10-30",
      "assignee": "Anshul Bhargava"
     },
@@ -10236,18 +9405,6 @@
      "assignee": "Yash Janeshwar"
     },
     {
-     "key": "AFVU-150",
-     "project": "AFVU",
-     "summary": "[Test] Registry: creation once, freeze, backfill, ids, isolation",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-02",
-     "due": "2026-10-30",
-     "assignee": "Anshul Bhargava"
-    },
-    {
      "key": "AFVU-151",
      "project": "AFVU",
      "summary": "[Backend] Bring in the build plan app, templates, hooks and routes",
@@ -10294,18 +9451,6 @@
      "resolved": "2026-11-05",
      "due": "2026-10-24",
      "assignee": "Yash Janeshwar"
-    },
-    {
-     "key": "AFVU-159",
-     "project": "AFVU",
-     "summary": "[Backend] Roster: architects in a department and assigned to accounts; check the cost of the chat list route",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-02",
-     "due": "2026-10-25",
-     "assignee": "Anshul Bhargava"
     },
     {
      "key": "AFVU-162",
@@ -10368,18 +9513,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "AFVU-185",
-     "project": "AFVU",
-     "summary": "[Backend] [Frontend] Release branch on both v3 repos and the developer kit: local setup with the UAT database copy, working rules and Jira process",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-19",
-     "resolved": "2026-11-02",
-     "due": "2026-10-30",
-     "assignee": "Anshul Bhargava"
-    },
-    {
      "key": "AFVU-191",
      "project": "AFVU",
      "summary": "Data centre audit done; load into CRM waits for the owner's go-ahead and CRM owners for 10 unresolved rows",
@@ -10428,30 +9561,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "AFVU-208",
-     "project": "AFVU",
-     "summary": "CRM foundation for GPU as a Service: an isolated gpu_cloud app with its own tables, switch and Rafay client",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-22",
-     "resolved": "2026-10-27",
-     "due": "2026-10-31",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-209",
-     "project": "AFVU",
-     "summary": "GPU as a Service in the catalog and its own configuration page on the Portal, ordered through the existing checkout",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-22",
-     "resolved": "2026-10-27",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
      "key": "AFVU-210",
      "project": "AFVU",
      "summary": "Provisioning: a paid GPU order becomes a Rafay organization, project and groups; pause and resume follow the subscription",
@@ -10473,30 +9582,6 @@
      "created": "2026-10-22",
      "resolved": "2026-11-15",
      "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-212",
-     "project": "AFVU",
-     "summary": "GPU service page: instances, GPU telemetry, usage, alerts and activity from Rafay, with the Open GPU Console button",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-22",
-     "resolved": "2026-10-27",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-213",
-     "project": "AFVU",
-     "summary": "Usage: hourly GPU usage from Rafay, priced by the CRM and shown on the GPU page's Usage tab",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-22",
-     "resolved": "2026-10-27",
-     "due": "2026-10-23",
      "assignee": "Anshul Bhargava"
     },
     {
@@ -10548,18 +9633,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "AFVU-229",
-     "project": "AFVU",
-     "summary": "[Backend] Record Rafay's sign-in events for the GPU page's Activity tab",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-23",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
      "key": "AFVU-239",
      "project": "AFVU",
      "summary": "[Backend] The build starts by itself when the deposit is confirmed, timed jobs, and payment holds that pause and resume GPUs",
@@ -10568,30 +9641,6 @@
      "statusCat": "done",
      "created": "2026-10-23",
      "resolved": "2026-10-27",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-241",
-     "project": "AFVU",
-     "summary": "[Backend] Signing in to the GPU console from the Portal: the single-use Launch ticket and the B2C claims call",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-23",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-242",
-     "project": "AFVU",
-     "summary": "[Backend + Frontend] Console role per team member, set by the owner on the GPU page",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-23",
-     "resolved": "2026-11-02",
      "due": null,
      "assignee": "Anshul Bhargava"
     },
@@ -10713,198 +9762,6 @@
      "created": "2026-10-27",
      "resolved": "2026-10-27",
      "due": "2026-10-27",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-285",
-     "project": "AFVU",
-     "summary": "[S2][P2] Proposal Page on the Agreement Step Loads Slowly",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-286",
-     "project": "AFVU",
-     "summary": "[S3][P3] Download Buttons Show No Loader While the File Is Being Generated",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-287",
-     "project": "AFVU",
-     "summary": "[S3][P3] Uvation Logo and Confidential Mark Are Missing in Summary and Invoice PDFs",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-288",
-     "project": "AFVU",
-     "summary": "[S2][P2] Payment Page After Signing Shows the Old Summary Design",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-289",
-     "project": "AFVU",
-     "summary": "[S3][P3] Improper Text Alignment and Layout in Proposal Document",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-290",
-     "project": "AFVU",
-     "summary": "[S2][P2] Signature Is Missing in the Downloaded Signed Proposal and on the Staff CRM Proposal Tab",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-291",
-     "project": "AFVU",
-     "summary": "[S3][P3] Categories and Cards Run Together on the Architect Add-ons Step",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-292",
-     "project": "AFVU",
-     "summary": "[S3][P3] Payment Page Is Distorted on Phones and Tablets, Server Specs Are Missing and Date of Issue Differs from the PDF",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-293",
-     "project": "AFVU",
-     "summary": "[S3][P3] Downloaded Summary PDF Does Not Match the Summary Page Design",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-294",
-     "project": "AFVU",
-     "summary": "[S3][P3] Price Section Is Crowded and Misaligned in the Summary PDF and the Proposal",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-295",
-     "project": "AFVU",
-     "summary": "[S2][P2] Downloaded Proposal Keeps Its Old Layout After a Release",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-296",
-     "project": "AFVU",
-     "summary": "[S2][P2] Changing the Network Design Shrinks the Factory (GB300 NVL72: 8 Racks Drop to 3)",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-297",
-     "project": "AFVU",
-     "summary": "Architect sizing follows the reference architecture: the CRM sizes each network design for the customer's GPU target",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-298",
-     "project": "AFVU",
-     "summary": "Design pictures (logos, backgrounds, banners, icons) come from the CDN, with a checked cache and bundled fallback",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-299",
-     "project": "AFVU",
-     "summary": "Our tests are part of the repo in the Portal, the CRM and the staff CRM, and run with upstream's",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-300",
-     "project": "AFVU",
-     "summary": "Pact contract tests between the Portal, the staff CRM and the CRM, verified against the Pact Broker",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-28",
-     "resolved": "2026-10-28",
-     "due": "2026-10-28",
      "assignee": "Anshul Bhargava"
     },
     {
@@ -11244,18 +10101,6 @@
      "assignee": "r.jaiswal"
     },
     {
-     "key": "AFVU-336",
-     "project": "AFVU",
-     "summary": "Live telemetry from NVIDIA DSX into the AI Factory hall, rack to server and GPU: built and checked locally (30 Oct)",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
      "key": "AFVU-340",
      "project": "AFVU",
      "summary": "Test: simulated live feed checked; cross-customer, stale and fallback cases left",
@@ -11338,18 +10183,6 @@
      "resolved": "2026-11-12",
      "due": null,
      "assignee": "Yash Janeshwar"
-    },
-    {
-     "key": "AFVU-348",
-     "project": "AFVU",
-     "summary": "NVIDIA DSX POD as a new platform under Modular and Nuclear, built to the Vera Rubin NVL72 RA: built, checked and pushed (30 Oct)",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-10-30",
-     "due": null,
-     "assignee": "Anshul Bhargava"
     },
     {
      "key": "AFVU-352",
@@ -11448,54 +10281,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "AFVU-362",
-     "project": "AFVU",
-     "summary": "[Backend] Merge feature/book-a-meeting into next-be v3 and deploy the CRM to AppTest with the meetings migrations, Graph keys and the sync job",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-363",
-     "project": "AFVU",
-     "summary": "[Frontend] Merge feature/book-a-meeting into NEXT-V3 and deploy the Portal Meetings tab and booking dialog to AppTest",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-364",
-     "project": "AFVU",
-     "summary": "[Frontend] Merge feature/book-a-meeting into NEXT-CRM-V3 and deploy the staff CRM Meetings screens to AppTest",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-365",
-     "project": "AFVU",
-     "summary": "[Backend] Switch Book a Meeting on when an AI Factory or GPU as a Service contract is signed, and backfill signed subscriptions",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
      "key": "AFVU-366",
      "project": "AFVU",
      "summary": "IT: limit the Graph app to roster mailboxes and set host hours (booking already works live on AppTest as of 11 Nov; only the directory list is refused, 403)",
@@ -11566,42 +10351,6 @@
      "resolved": "2026-11-12",
      "due": null,
      "assignee": "Yash Janeshwar"
-    },
-    {
-     "key": "AFVU-372",
-     "project": "AFVU",
-     "summary": "[Backend] Follow the host's own calendar, let customers move a booked meeting, record who moved it, and write the minutes email in the meeting's time zone",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-373",
-     "project": "AFVU",
-     "summary": "[Frontend] Portal: Move a booked meeting, show host cancelled and host moved meetings, \"Moved by\" on every move, clearer meeting rows",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-374",
-     "project": "AFVU",
-     "summary": "[Frontend] Staff CRM: label meetings the host cancelled or moved in their calendar, and show who moved a meeting",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-02",
-     "due": null,
-     "assignee": "Anshul Bhargava"
     },
     {
      "key": "AFVU-375",
@@ -16836,24 +15585,12 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "UC-131",
-     "project": "UC",
-     "summary": "QA & validation — out-of-scope handling test pass",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-08-13",
-     "resolved": "2026-11-02",
-     "due": "2026-10-30",
-     "assignee": "Nareddy Shiva Prasad Reddy"
-    },
-    {
      "key": "UC-132",
      "project": "UC",
      "summary": "Design & technical spec — enquiry analytics event schema",
      "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-12-15",
@@ -16864,8 +15601,8 @@
      "project": "UC",
      "summary": "Implementation — enquiry analytics & content-gap dashboard",
      "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-12-15",
@@ -17388,30 +16125,6 @@
      "assignee": "Ankit Saxena"
     },
     {
-     "key": "UC-41",
-     "project": "UC",
-     "summary": "Implementation — agent console, handoff queue & SLA timers",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-08-13",
-     "resolved": "2026-11-02",
-     "due": "2026-10-21",
-     "assignee": "Ankit Saxena"
-    },
-    {
-     "key": "UC-42",
-     "project": "UC",
-     "summary": "QA & validation — Milestone 3 handoff queue sign-off",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-08-13",
-     "resolved": "2026-11-02",
-     "due": "2026-10-21",
-     "assignee": "Ankit Saxena"
-    },
-    {
      "key": "UC-45",
      "project": "UC",
      "summary": "Implementation — in-chat RFQ flow & CRM integration",
@@ -17433,30 +16146,6 @@
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-11-13",
-     "assignee": "Ankit Saxena"
-    },
-    {
-     "key": "UC-53",
-     "project": "UC",
-     "summary": "Implementation — internal KB source ingestion into isolated index (conditional)",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-08-13",
-     "resolved": "2026-11-02",
-     "due": "2026-10-26",
-     "assignee": "Ankit Saxena"
-    },
-    {
-     "key": "UC-54",
-     "project": "UC",
-     "summary": "QA & validation — internal KB isolation & access-control verification",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-08-13",
-     "resolved": "2026-11-02",
-     "due": "2026-10-26",
      "assignee": "Ankit Saxena"
     },
     {
@@ -17508,24 +16197,36 @@
      "assignee": "Nareddy Shiva Prasad Reddy"
     },
     {
-     "key": "UC-66",
+     "key": "UC-64",
      "project": "UC",
-     "summary": "Out-of-scope account request handling — declines & routing",
+     "summary": "Personalised plan comparison & support ticket status for signed-in users",
      "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
+     "status": "To Do",
+     "statusCat": "new",
      "created": "2026-08-13",
-     "resolved": "2026-11-02",
-     "due": "2026-10-30",
-     "assignee": "Nareddy Shiva Prasad Reddy"
+     "resolved": null,
+     "due": "2026-12-06",
+     "assignee": "Ankit Saxena"
+    },
+    {
+     "key": "UC-65",
+     "project": "UC",
+     "summary": "Low-risk actions with step-up confirmation (email, tracking, ticket, plan-change)",
+     "type": "Story",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2026-12-13",
+     "assignee": "Ankit Saxena"
     },
     {
      "key": "UC-67",
      "project": "UC",
      "summary": "Product/enquiry analytics & content-gap closure workflow",
      "type": "Story",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-12-15",
@@ -17616,30 +16317,6 @@
      "assignee": "Ankit Saxena"
     },
     {
-     "key": "UC-84",
-     "project": "UC",
-     "summary": "Design & technical spec — agent console UI & SLA-timer logic",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-08-13",
-     "resolved": "2026-11-02",
-     "due": "2026-10-21",
-     "assignee": "Ankit Saxena"
-    },
-    {
-     "key": "UC-85",
-     "project": "UC",
-     "summary": "Integration & security review — agent console access control",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-08-13",
-     "resolved": "2026-11-02",
-     "due": "2026-10-21",
-     "assignee": "Ankit Saxena"
-    },
-    {
      "key": "UC-88",
      "project": "UC",
      "summary": "Design & technical spec — live-join transcript continuity",
@@ -17676,30 +16353,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "UC-96",
-     "project": "UC",
-     "summary": "Design & technical spec — demand-tracking ranking logic",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-08-13",
-     "resolved": "2026-11-02",
-     "due": "2026-10-26",
-     "assignee": "Ankit Saxena"
-    },
-    {
-     "key": "UC-97",
-     "project": "UC",
-     "summary": "Integration & security review — demand data anonymisation check",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-08-13",
-     "resolved": "2026-11-02",
-     "due": "2026-10-26",
-     "assignee": "Ankit Saxena"
-    },
-    {
      "key": "UP-33",
      "project": "UP",
      "summary": "Design Review meeting",
@@ -17710,18 +16363,6 @@
      "resolved": null,
      "due": null,
      "assignee": null
-    },
-    {
-     "key": "UP-41",
-     "project": "UP",
-     "summary": "Rafay SSO Integration",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-06",
-     "resolved": "2026-11-02",
-     "due": "2026-10-15",
-     "assignee": "Anshul Bhargava"
     },
     {
      "key": "USP-4506",
