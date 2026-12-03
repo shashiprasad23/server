@@ -1,5 +1,5 @@
 {
- "snapshotDate": "2026-12-02",
+ "snapshotDate": "2026-12-03",
  "people": [
   {
    "name": "Anshul Bhargava",
@@ -102,7 +102,7 @@
      "resolved": "2026-11-12",
      "due": "2026-10-30",
      "assignee": "Anshul Bhargava",
-     "spentHours": 5.5,
+     "spentHours": 9.5,
      "logs": [
       [
        "2026-10-26",
@@ -115,22 +115,12 @@
       [
        "2026-12-01",
        3.0
+      ],
+      [
+       "2026-12-02",
+       4.0
       ]
      ]
-    },
-    {
-     "key": "AFVU-142",
-     "project": "AFVU",
-     "summary": "[Backend] Confirm every endpoint the new page calls on the updated CRM, with the same shape",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-02",
-     "due": "2026-11-16",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
     },
     {
      "key": "AFVU-152",
@@ -3283,6 +3273,20 @@
      "created": "2026-11-27",
      "resolved": null,
      "due": null,
+     "assignee": "Anshul Bhargava",
+     "spentHours": 0.0,
+     "logs": []
+    },
+    {
+     "key": "AFVU-557",
+     "project": "AFVU",
+     "summary": "[S2][P2] Product Images Missing in Downloaded Summary PDF for AI Factory in Production",
+     "type": "Bug",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-12-03",
+     "resolved": null,
+     "due": "2026-12-15",
      "assignee": "Anshul Bhargava",
      "spentHours": 0.0,
      "logs": []
@@ -9213,42 +9217,6 @@
      "assignee": "Ankit Sharma"
     },
     {
-     "key": "AFVU-124",
-     "project": "AFVU",
-     "summary": "Customer-safe factory-config route, probe-access route and the tester tools list",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-03",
-     "due": "2026-11-16",
-     "assignee": "Ankit Sharma"
-    },
-    {
-     "key": "AFVU-125",
-     "project": "AFVU",
-     "summary": "New service dashboard: Dashboard tab sections, journey view, access rules, and the switch with the old page as fallback",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-03",
-     "due": "2026-10-31",
-     "assignee": "Ankit Sharma"
-    },
-    {
-     "key": "AFVU-126",
-     "project": "AFVU",
-     "summary": "Interactive View: the 3D hall, site view, probes, tickets and components table, in Provisioning and in Active",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-03",
-     "due": "2026-10-31",
-     "assignee": "Ankit Sharma"
-    },
-    {
      "key": "AFVU-127",
      "project": "AFVU",
      "summary": "Component registry: a permanent id for every part of a subscription, in the CRM and shown in the Portal",
@@ -9297,18 +9265,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "AFVU-136",
-     "project": "AFVU",
-     "summary": "[Backend] Bring in the factory designer app, migrations and loader; check the old-table dependencies",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-03",
-     "due": "2026-11-16",
-     "assignee": "Yash Janeshwar"
-    },
-    {
      "key": "AFVU-138",
      "project": "AFVU",
      "summary": "Configurator test: pricing and option cases checked 30 Oct; order flows, idempotent load, fallback left",
@@ -9319,66 +9275,6 @@
      "resolved": "2026-11-12",
      "due": "2026-10-30",
      "assignee": "r.jaiswal"
-    },
-    {
-     "key": "AFVU-139",
-     "project": "AFVU",
-     "summary": "[Backend] Bring in the factory-config and probe-access routes with the allow-list",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-02",
-     "due": "2026-11-16",
-     "assignee": "Yash Janeshwar"
-    },
-    {
-     "key": "AFVU-141",
-     "project": "AFVU",
-     "summary": "[Test] factory-config and probe-access: isolation, allow-list, billing rule, failure states",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-03",
-     "due": "2026-10-27",
-     "assignee": "r.jaiswal"
-    },
-    {
-     "key": "AFVU-142",
-     "project": "AFVU",
-     "summary": "[Backend] Confirm every endpoint the new page calls on the updated CRM, with the same shape",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-02",
-     "due": "2026-11-16",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-144",
-     "project": "AFVU",
-     "summary": "[Test] New dashboard: every stage, every role, desktop and phone, switch off and on",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-03",
-     "due": "2026-10-31",
-     "assignee": "r.jaiswal"
-    },
-    {
-     "key": "AFVU-145",
-     "project": "AFVU",
-     "summary": "[Backend] Probe, ticket and datacenter routes behave the same on the updated CRM",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-03",
-     "due": "2026-11-16",
-     "assignee": "Yash Janeshwar"
     },
     {
      "key": "AFVU-147",
@@ -9463,18 +9359,6 @@
      "resolved": "2026-11-05",
      "due": "2026-11-16",
      "assignee": "Yash Janeshwar"
-    },
-    {
-     "key": "AFVU-164",
-     "project": "AFVU",
-     "summary": "[Test] Execute the UAT plan, regression, security, accessibility and browser checks, and write the sign-off report",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-03",
-     "due": "2026-10-31",
-     "assignee": "r.jaiswal"
     },
     {
      "key": "AFVU-165",
@@ -15613,8 +15497,8 @@
      "project": "UC",
      "summary": "Integration & security review — enquiry analytics data access",
      "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-12-15",
@@ -15625,8 +15509,8 @@
      "project": "UC",
      "summary": "QA & validation — content-gap closure workflow test pass",
      "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-12-15",
@@ -16535,18 +16419,6 @@
     }
    ],
    "reported": [
-    {
-     "key": "UP-36",
-     "project": "UP",
-     "summary": "Dashboard creation",
-     "type": "Subtask",
-     "status": "Backlog",
-     "statusCat": "new",
-     "created": "2026-09-22",
-     "resolved": null,
-     "due": null,
-     "assignee": null
-    },
     {
      "key": "UP-53",
      "project": "UP",
