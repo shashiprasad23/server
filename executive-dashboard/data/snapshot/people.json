@@ -1,5 +1,5 @@
 {
- "snapshotDate": "2026-12-03",
+ "snapshotDate": "2026-12-04",
  "people": [
   {
    "name": "Anshul Bhargava",
@@ -102,7 +102,7 @@
      "resolved": "2026-11-12",
      "due": "2026-10-30",
      "assignee": "Anshul Bhargava",
-     "spentHours": 9.5,
+     "spentHours": 12.5,
      "logs": [
       [
        "2026-10-26",
@@ -119,6 +119,14 @@
       [
        "2026-12-02",
        4.0
+      ],
+      [
+       "2026-12-03",
+       1.5
+      ],
+      [
+       "2026-12-03",
+       1.5
       ]
      ]
     },
@@ -225,20 +233,6 @@
        0.5
       ]
      ]
-    },
-    {
-     "key": "AFVU-197",
-     "project": "AFVU",
-     "summary": "[Frontend] Realistic hall components: switches, storage, NVL72 rack parts, CDU and racks drawn from the ordered design; neutral realistic power room; no made-up numbers",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-20",
-     "resolved": "2026-10-21",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
     },
     {
      "key": "AFVU-206",
@@ -9073,8 +9067,13 @@
      "resolved": "2026-11-20",
      "due": null,
      "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
+     "spentHours": 1.0,
+     "logs": [
+      [
+       "2026-12-03",
+       1.0
+      ]
+     ]
     },
     {
      "key": "USP-4513",
@@ -9289,30 +9288,6 @@
      "assignee": "r.jaiswal"
     },
     {
-     "key": "AFVU-148",
-     "project": "AFVU",
-     "summary": "[Backend] Bring in the component registry app, hooks, backfill and routes",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-04",
-     "due": "2026-11-16",
-     "assignee": "Yash Janeshwar"
-    },
-    {
-     "key": "AFVU-151",
-     "project": "AFVU",
-     "summary": "[Backend] Bring in the build plan app, templates, hooks and routes",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-04",
-     "due": "2026-11-16",
-     "assignee": "Yash Janeshwar"
-    },
-    {
      "key": "AFVU-152",
      "project": "AFVU",
      "summary": "[Backend] Document the staff build plan API for the CRM admin screen team and agree who builds the screen",
@@ -9406,18 +9381,6 @@
      "created": "2026-10-19",
      "resolved": "2026-11-12",
      "due": "2026-10-30",
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-197",
-     "project": "AFVU",
-     "summary": "[Frontend] Realistic hall components: switches, storage, NVL72 rack parts, CDU and racks drawn from the ordered design; neutral realistic power room; no made-up numbers",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-20",
-     "resolved": "2026-10-21",
-     "due": null,
      "assignee": "Anshul Bhargava"
     },
     {
