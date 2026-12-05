@@ -1,5 +1,5 @@
 {
- "snapshotDate": "2026-12-04",
+ "snapshotDate": "2026-12-05",
  "issues": [
   {
    "key": "DM-1003",
@@ -1542,36 +1542,6 @@
    "created": "2026-11-04",
    "updated": "2026-11-06",
    "resolved": "2026-11-06",
-   "due": "2026-11-05",
-   "parent": null,
-   "parentSummary": ""
-  },
-  {
-   "key": "VTN-1969",
-   "project": "VTN",
-   "summary": "Project Genesis design",
-   "type": "Task",
-   "status": "Done",
-   "statusCat": "done",
-   "assignee": "Ivan Divjakovic",
-   "created": "2026-11-04",
-   "updated": "2026-11-05",
-   "resolved": "2026-11-04",
-   "due": "2026-11-03",
-   "parent": null,
-   "parentSummary": ""
-  },
-  {
-   "key": "VTN-1970",
-   "project": "VTN",
-   "summary": "Project Genesis - adjutment - new layout concept",
-   "type": "Task",
-   "status": "Done",
-   "statusCat": "done",
-   "assignee": "Ivan Divjakovic",
-   "created": "2026-11-04",
-   "updated": "2026-11-05",
-   "resolved": "2026-11-05",
    "due": "2026-11-05",
    "parent": null,
    "parentSummary": ""
@@ -3276,12 +3246,12 @@
    "project": "VTN",
    "summary": "daily logs Raluca",
    "type": "Task",
-   "status": "In Progress",
-   "statusCat": "indeterminate",
+   "status": "Done",
+   "statusCat": "done",
    "assignee": "Raluca Conea",
    "created": "2026-11-17",
-   "updated": "2026-12-03",
-   "resolved": null,
+   "updated": "2026-12-05",
+   "resolved": "2026-12-05",
    "due": "2026-11-30",
    "parent": null,
    "parentSummary": ""

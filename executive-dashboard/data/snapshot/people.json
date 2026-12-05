@@ -1,5 +1,5 @@
 {
- "snapshotDate": "2026-12-04",
+ "snapshotDate": "2026-12-05",
  "people": [
   {
    "name": "Anshul Bhargava",
@@ -867,98 +867,6 @@
      ]
     },
     {
-     "key": "AFVU-380",
-     "project": "AFVU",
-     "summary": "[Frontend] Architect Genesis hall draws the wrong rack, and a second model shows only after Back",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-04",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.5,
-     "logs": [
-      [
-       "2026-11-04",
-       0.33
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-381",
-     "project": "AFVU",
-     "summary": "[Frontend] A second Genesis model appears only after Back when the size passes one container",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-04",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.5,
-     "logs": [
-      [
-       "2026-11-04",
-       0.33
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-382",
-     "project": "AFVU",
-     "summary": "[Frontend] Genesis Titan card says 12 racks but the container shows one rack",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.5,
-     "logs": [
-      [
-       "2026-11-04",
-       0.33
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-383",
-     "project": "AFVU",
-     "summary": "[Frontend] Architect Genesis hall draws a full NVL72 rack when the scale says 4 servers",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-04",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.5,
-     "logs": [
-      [
-       "2026-11-04",
-       0.33
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
      "key": "AFVU-387",
      "project": "AFVU",
      "summary": "[Frontend] Genesis Titan is offered for a 36-rack DGX B300 build it cannot hold",
@@ -1217,98 +1125,6 @@
      ]
     },
     {
-     "key": "AFVU-397",
-     "project": "AFVU",
-     "summary": "[Frontend] Scale step says switch counts are rounded \"to whole pairs (one per network plane)\" on single-plane designs such as DGX B300 InfiniBand",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.5,
-     "logs": [
-      [
-       "2026-11-04",
-       0.33
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-398",
-     "project": "AFVU",
-     "summary": "[Frontend] Changing system after a large build silently cuts the size: a 16-unit GB300 build (9,216 GPUs) becomes 3 units of DGX B300 (1,728 GPUs) with no warning on the System step",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.5,
-     "logs": [
-      [
-       "2026-11-04",
-       0.33
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-399",
-     "project": "AFVU",
-     "summary": "[Frontend] Exploded GPU view labels every GPU \"NVIDIA B300\", including the Rubin GPUs of Vera Rubin NVL72 and Rubin NVL8",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.5,
-     "logs": [
-      [
-       "2026-11-04",
-       0.33
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-400",
-     "project": "AFVU",
-     "summary": "[Backend] DGX Vera Rubin NVL72 shows \"NVIDIA has tested this design up to 1 block\", but the RA says a fully tested system scales to two SUs",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.42,
-     "logs": [
-      [
-       "2026-11-04",
-       0.25
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
      "key": "AFVU-401",
      "project": "AFVU",
      "summary": "[Backend] IT load ignores the chosen system for rack-sized designs: Vera Rubin NVL72 OEM-integrated (227 kW per rack) shows the same 4.35 MW as the DGX system (250 kW per rack)",
@@ -1359,75 +1175,6 @@
       [
        "2026-11-12",
        1.0
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-403",
-     "project": "AFVU",
-     "summary": "[Frontend] HGX Rubin NVL8 shows 0.1 MW for 1,152 GPUs because compute power is unknown; the warning appears only on the review step, and site matching uses the wrong figure",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.42,
-     "logs": [
-      [
-       "2026-11-04",
-       0.25
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-404",
-     "project": "AFVU",
-     "summary": "[Frontend] NVIDIA DSX POD at 18 SU shows 38.95 MW above the 36.00 MW container limit",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.42,
-     "logs": [
-      [
-       "2026-11-04",
-       0.25
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-405",
-     "project": "AFVU",
-     "summary": "[Frontend] Storage step calls the recommended capacity the NVIDIA reference architecture",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.42,
-     "logs": [
-      [
-       "2026-11-04",
-       0.25
-      ],
-      [
-       "2026-11-05",
-       0.17
       ]
      ]
     },
@@ -2143,44 +1890,6 @@
       [
        "2026-11-06",
        0.5
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-452",
-     "project": "AFVU",
-     "summary": "Plan: GPU-hour rate engine for GPU as a Service",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.17,
-     "logs": [
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-453",
-     "project": "AFVU",
-     "summary": "Measure the test suite times and propose how to shorten them",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.17,
-     "logs": [
-      [
-       "2026-11-05",
-       0.17
       ]
      ]
     },
@@ -9312,30 +9021,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "AFVU-155",
-     "project": "AFVU",
-     "summary": "[Backend] Updates feed and notification hook on the updated base; check the payload against the real service",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-05",
-     "due": "2026-10-24",
-     "assignee": "Yash Janeshwar"
-    },
-    {
-     "key": "AFVU-162",
-     "project": "AFVU",
-     "summary": "[Backend] Backend test runs, security declarations and route performance on the integrated code",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-05",
-     "due": "2026-11-16",
-     "assignee": "Yash Janeshwar"
-    },
-    {
      "key": "AFVU-165",
      "project": "AFVU",
      "summary": "Migrations and loaders scripted for AppTest; switch order and rollback runbook still to write",
@@ -10275,30 +9960,6 @@
      "key": "AFVU-451",
      "project": "AFVU",
      "summary": "Plan: Modular and Nuclear AI Factory sites, with the approved site list and site choice in the configurator",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-452",
-     "project": "AFVU",
-     "summary": "Plan: GPU-hour rate engine for GPU as a Service",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-453",
-     "project": "AFVU",
-     "summary": "Measure the test suite times and propose how to shorten them",
      "type": "Task",
      "status": "Done",
      "statusCat": "done",
