@@ -1,5 +1,5 @@
 {
- "snapshotDate": "2026-12-05",
+ "snapshotDate": "2026-12-06",
  "people": [
   {
    "name": "Anshul Bhargava",
@@ -994,29 +994,6 @@
      ]
     },
     {
-     "key": "AFVU-392",
-     "project": "AFVU",
-     "summary": "[Frontend] DGX GB300 at 1 SU shows 1.31 MW; the NVIDIA RA says 1.2 MW per SU, and the 142 kW per rack the page uses is not in the RA",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-05",
-     "due": "2026-11-05",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.5,
-     "logs": [
-      [
-       "2026-11-04",
-       0.33
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
      "key": "AFVU-393",
      "project": "AFVU",
      "summary": "[Frontend] DGX GB300 Scale step cites the GB300 RA for optics, storage and control counts that come from the DGX B300 RAs or a Uvation default",
@@ -1675,52 +1652,6 @@
      "logs": []
     },
     {
-     "key": "AFVU-438",
-     "project": "AFVU",
-     "summary": "[S3][P3] Close Button Is Highlighted by Default and Tooltip Is Missing When Opening New Event",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-04",
-     "resolved": "2026-11-06",
-     "due": "2026-11-15",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.67,
-     "logs": [
-      [
-       "2026-11-05",
-       0.17
-      ],
-      [
-       "2026-11-06",
-       0.5
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-439",
-     "project": "AFVU",
-     "summary": "[S3][P3] Incorrect Schedule Meeting Button Height and Bottom Spacing",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-04",
-     "resolved": "2026-11-06",
-     "due": "2026-11-15",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 1.17,
-     "logs": [
-      [
-       "2026-11-05",
-       0.17
-      ],
-      [
-       "2026-11-06",
-       1.0
-      ]
-     ]
-    },
-    {
      "key": "AFVU-440",
      "project": "AFVU",
      "summary": "[Frontend] Genesis Titan hall shows 32 DGX B300 servers at 1 SU; Scale and the RA count 72",
@@ -1738,90 +1669,6 @@
        0.17
       ]
      ]
-    },
-    {
-     "key": "AFVU-441",
-     "project": "AFVU",
-     "summary": "[S3][P3] Meeting Details Popup Overflows and Does Not Support Scrolling for Long Title and Description",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-04",
-     "resolved": "2026-11-06",
-     "due": "2026-11-15",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 1.17,
-     "logs": [
-      [
-       "2026-11-05",
-       0.17
-      ],
-      [
-       "2026-11-06",
-       1.0
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-443",
-     "project": "AFVU",
-     "summary": "[Frontend] Genesis Titan at 2 SU leaves TITAN-05 half empty; 36 RA racks do not fill 5 complete containers",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-06",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.17,
-     "logs": [
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-444",
-     "project": "AFVU",
-     "summary": "[Frontend] 32 SU Dell XE9780 on Titan shows 4 containers; 16 racks need 2",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-06",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
-     "key": "AFVU-445",
-     "project": "AFVU",
-     "summary": "[Backend] Enterprise HGX B300 at 128 nodes shows 12 converged SN5600; RA Table 9 is 48",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
-     "key": "AFVU-446",
-     "project": "AFVU",
-     "summary": "[Frontend] Enterprise XE9780L can be set to 2 SU; the RA and CRM only sell 8, 16 or 32",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-06",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
     },
     {
      "key": "AFVU-447",
@@ -8683,10 +8530,10 @@
      "project": "USP",
      "summary": "Book a meeting – end to end (booking, calendar view, modal fixes)",
      "type": "Story",
-     "status": "In Progress",
-     "statusCat": "indeterminate",
+     "status": "Done",
+     "statusCat": "done",
      "created": "2026-11-03",
-     "resolved": null,
+     "resolved": "2026-12-06",
      "due": "2026-11-30",
      "assignee": "Anshul Bhargava",
      "spentHours": 13.5,
@@ -8746,7 +8593,7 @@
      "statusCat": "indeterminate",
      "created": "2026-11-20",
      "resolved": null,
-     "due": null,
+     "due": "2026-12-15",
      "assignee": "Anshul Bhargava",
      "spentHours": 0.0,
      "logs": []
@@ -8897,6 +8744,90 @@
        1.5
       ]
      ]
+    },
+    {
+     "key": "USP-4546",
+     "project": "USP",
+     "summary": "Architect offers only systems that can be ordered and the hall shows totals for the whole order",
+     "type": "Bug",
+     "status": "Done",
+     "statusCat": "done",
+     "created": "2026-12-06",
+     "resolved": "2026-12-06",
+     "due": null,
+     "assignee": "Anshul Bhargava",
+     "spentHours": 0.0,
+     "logs": []
+    },
+    {
+     "key": "USP-4547",
+     "project": "USP",
+     "summary": "CRM tab strips scroll sideways on a phone instead of overflowing",
+     "type": "Bug",
+     "status": "Done",
+     "statusCat": "done",
+     "created": "2026-12-06",
+     "resolved": "2026-12-06",
+     "due": null,
+     "assignee": "Anshul Bhargava",
+     "spentHours": 0.0,
+     "logs": []
+    },
+    {
+     "key": "USP-4549",
+     "project": "USP",
+     "summary": "Proposal and Download Summary PDFs no longer fail with a 502 error",
+     "type": "Bug",
+     "status": "Done",
+     "statusCat": "done",
+     "created": "2026-12-06",
+     "resolved": "2026-12-06",
+     "due": null,
+     "assignee": "Anshul Bhargava",
+     "spentHours": 0.0,
+     "logs": []
+    },
+    {
+     "key": "USP-4551",
+     "project": "USP",
+     "summary": "Demo team can run demo scenarios from the AI Factory dashboard",
+     "type": "Story",
+     "status": "Done",
+     "statusCat": "done",
+     "created": "2026-12-06",
+     "resolved": "2026-12-06",
+     "due": null,
+     "assignee": "Anshul Bhargava",
+     "spentHours": 0.0,
+     "logs": []
+    },
+    {
+     "key": "USP-4552",
+     "project": "USP",
+     "summary": "Portal build no longer runs out of memory (Node heap 6 GB)",
+     "type": "Task",
+     "status": "Done",
+     "statusCat": "done",
+     "created": "2026-12-06",
+     "resolved": "2026-12-06",
+     "due": null,
+     "assignee": "Anshul Bhargava",
+     "spentHours": 0.0,
+     "logs": []
+    },
+    {
+     "key": "USP-4554",
+     "project": "USP",
+     "summary": "AI Factory catalogue data loads land on the AI Factory product on every server",
+     "type": "Task",
+     "status": "Done",
+     "statusCat": "done",
+     "created": "2026-12-06",
+     "resolved": "2026-12-06",
+     "due": null,
+     "assignee": "Anshul Bhargava",
+     "spentHours": 0.0,
+     "logs": []
     }
    ],
    "reported": [
@@ -15905,7 +15836,7 @@
      "statusCat": "indeterminate",
      "created": "2026-11-20",
      "resolved": null,
-     "due": null,
+     "due": "2026-12-15",
      "assignee": "Anshul Bhargava"
     },
     {
