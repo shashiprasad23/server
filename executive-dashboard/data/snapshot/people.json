@@ -1,5 +1,5 @@
 {
- "snapshotDate": "2026-12-06",
+ "snapshotDate": "2026-12-07",
  "people": [
   {
    "name": "Anshul Bhargava",
@@ -602,34 +602,6 @@
      "logs": []
     },
     {
-     "key": "AFVU-342",
-     "project": "AFVU",
-     "summary": "[Backend] Push the CRM part to next-be v3, merge into demo/main and migrate on AppTest",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-11-06",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
-     "key": "AFVU-343",
-     "project": "AFVU",
-     "summary": "[Frontend] Push the Portal part to NEXT-V3 and merge into demo/main",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-11-06",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.0,
-     "logs": []
-    },
-    {
      "key": "AFVU-345",
      "project": "AFVU",
      "summary": "Data: real site DSX route and credentials needed from the site and NVIDIA",
@@ -808,44 +780,6 @@
      "assignee": "Anshul Bhargava",
      "spentHours": 0.0,
      "logs": []
-    },
-    {
-     "key": "AFVU-375",
-     "project": "AFVU",
-     "summary": "[Backend] Staff can delete an unused role, and a customer can change the guests and agenda of a meeting that has not started",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-07",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-11-02",
-       0.25
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-376",
-     "project": "AFVU",
-     "summary": "[Frontend] Portal: Edit a meeting's guests and agenda from My meetings",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-07",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.25,
-     "logs": [
-      [
-       "2026-11-02",
-       0.25
-      ]
-     ]
     },
     {
      "key": "AFVU-377",
@@ -1737,82 +1671,6 @@
       [
        "2026-11-06",
        0.5
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-454",
-     "project": "AFVU",
-     "summary": "[Backend] Book a Meeting free times answer 500 for a host whose working hours are set in Asia/Calcutta",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-07",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.17,
-     "logs": [
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-455",
-     "project": "AFVU",
-     "summary": "[Frontend] Moving a meeting hides the free times beside its own place",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-07",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.17,
-     "logs": [
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-456",
-     "project": "AFVU",
-     "summary": "[Frontend] Joining a Teams call before the host starts it ends the call instead of waiting",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-07",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.08,
-     "logs": [
-      [
-       "2026-11-05",
-       0.08
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-457",
-     "project": "AFVU",
-     "summary": "[Frontend] The meeting card names the subscription under the description",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-07",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.08,
-     "logs": [
-      [
-       "2026-11-05",
-       0.08
       ]
      ]
     },
@@ -2837,6 +2695,20 @@
      "created": "2026-12-03",
      "resolved": null,
      "due": "2026-12-15",
+     "assignee": "Anshul Bhargava",
+     "spentHours": 0.0,
+     "logs": []
+    },
+    {
+     "key": "AFVU-559",
+     "project": "AFVU",
+     "summary": "[PROD] AI Factory Architect: 'Order this design' button is disabled on the Review step",
+     "type": "Bug",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-12-07",
+     "resolved": null,
+     "due": null,
      "assignee": "Anshul Bhargava",
      "spentHours": 0.0,
      "logs": []
@@ -8856,18 +8728,6 @@
      "assignee": "Ankit Sharma"
     },
     {
-     "key": "AFVU-127",
-     "project": "AFVU",
-     "summary": "Component registry: a permanent id for every part of a subscription, in the CRM and shown in the Portal",
-     "type": "Story",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-16",
-     "resolved": "2026-11-06",
-     "due": "2026-10-31",
-     "assignee": "Aman prakash"
-    },
-    {
      "key": "AFVU-128",
      "project": "AFVU",
      "summary": "Build plan: built and tested on AppTest; phone and hall checks and notifications left",
@@ -9588,30 +9448,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "AFVU-342",
-     "project": "AFVU",
-     "summary": "[Backend] Push the CRM part to next-be v3, merge into demo/main and migrate on AppTest",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-11-06",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-343",
-     "project": "AFVU",
-     "summary": "[Frontend] Push the Portal part to NEXT-V3 and merge into demo/main",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-30",
-     "resolved": "2026-11-06",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
      "key": "AFVU-345",
      "project": "AFVU",
      "summary": "Data: real site DSX route and credentials needed from the site and NVIDIA",
@@ -9816,30 +9652,6 @@
      "assignee": "Yash Janeshwar"
     },
     {
-     "key": "AFVU-375",
-     "project": "AFVU",
-     "summary": "[Backend] Staff can delete an unused role, and a customer can change the guests and agenda of a meeting that has not started",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-07",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-376",
-     "project": "AFVU",
-     "summary": "[Frontend] Portal: Edit a meeting's guests and agenda from My meetings",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-07",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
      "key": "AFVU-377",
      "project": "AFVU",
      "summary": "Staff Meetings tab: moved into Support Roster; Arrange row and delete-role to re-check",
@@ -9896,54 +9708,6 @@
      "statusCat": "done",
      "created": "2026-11-05",
      "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-454",
-     "project": "AFVU",
-     "summary": "[Backend] Book a Meeting free times answer 500 for a host whose working hours are set in Asia/Calcutta",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-07",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-455",
-     "project": "AFVU",
-     "summary": "[Frontend] Moving a meeting hides the free times beside its own place",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-07",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-456",
-     "project": "AFVU",
-     "summary": "[Frontend] Joining a Teams call before the host starts it ends the call instead of waiting",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-07",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-457",
-     "project": "AFVU",
-     "summary": "[Frontend] The meeting card names the subscription under the description",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-07",
      "due": null,
      "assignee": "Anshul Bhargava"
     },
@@ -15028,7 +14792,7 @@
      "project": "UC",
      "summary": "Design & technical spec — enquiry analytics event schema",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
@@ -15040,7 +14804,7 @@
      "project": "UC",
      "summary": "Implementation — enquiry analytics & content-gap dashboard",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
@@ -15052,7 +14816,7 @@
      "project": "UC",
      "summary": "Integration & security review — enquiry analytics data access",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
@@ -15064,7 +14828,7 @@
      "project": "UC",
      "summary": "QA & validation — content-gap closure workflow test pass",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
@@ -15136,8 +14900,8 @@
      "project": "UC",
      "summary": "Design & technical spec — canned response templates & routing rules",
      "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-12-15",
@@ -15148,8 +14912,8 @@
      "project": "UC",
      "summary": "Implementation — canned response library & handoff routing",
      "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-12-15",
@@ -15636,6 +15400,42 @@
      "assignee": "Nareddy Shiva Prasad Reddy"
     },
     {
+     "key": "UC-61",
+     "project": "UC",
+     "summary": "Internationalization — language selection & localized UI strings",
+     "type": "Story",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2027-01-29",
+     "assignee": "Ankit Saxena"
+    },
+    {
+     "key": "UC-62",
+     "project": "UC",
+     "summary": "Mobile responsive layout — full-screen widget experience",
+     "type": "Story",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2027-01-29",
+     "assignee": "Ankit Saxena"
+    },
+    {
+     "key": "UC-63",
+     "project": "UC",
+     "summary": "Milestone 1 production hardening, monitoring & public launch",
+     "type": "Story",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-08-13",
+     "resolved": null,
+     "due": "2027-01-29",
+     "assignee": "Ankit Saxena"
+    },
+    {
      "key": "UC-64",
      "project": "UC",
      "summary": "Personalised plan comparison & support ticket status for signed-in users",
@@ -15644,7 +15444,7 @@
      "statusCat": "new",
      "created": "2026-08-13",
      "resolved": null,
-     "due": "2026-12-06",
+     "due": "2027-01-29",
      "assignee": "Ankit Saxena"
     },
     {
@@ -15656,7 +15456,7 @@
      "statusCat": "new",
      "created": "2026-08-13",
      "resolved": null,
-     "due": "2026-12-13",
+     "due": "2027-01-29",
      "assignee": "Ankit Saxena"
     },
     {
@@ -15664,7 +15464,7 @@
      "project": "UC",
      "summary": "Product/enquiry analytics & content-gap closure workflow",
      "type": "Story",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
@@ -15676,8 +15476,8 @@
      "project": "UC",
      "summary": "Handoff queue canned responses & business-hours routing rules",
      "type": "Story",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-12-15",
