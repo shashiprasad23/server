@@ -1,5 +1,5 @@
 {
- "snapshotDate": "2026-12-09",
+ "snapshotDate": "2026-12-10",
  "people": [
   {
    "name": "Anshul Bhargava",
@@ -471,10 +471,10 @@
      "project": "AFVU",
      "summary": "GPU as a Service: record Rafay sign-in events for the GPU page's Activity tab",
      "type": "Story",
-     "status": "In Progress",
-     "statusCat": "indeterminate",
+     "status": "Done",
+     "statusCat": "done",
      "created": "2026-10-27",
-     "resolved": null,
+     "resolved": "2026-12-10",
      "due": "2026-11-16",
      "assignee": "Anshul Bhargava",
      "spentHours": 0.0,
@@ -801,33 +801,6 @@
      ]
     },
     {
-     "key": "AFVU-387",
-     "project": "AFVU",
-     "summary": "[Frontend] Genesis Titan is offered for a 36-rack DGX B300 build it cannot hold",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-10",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 1.67,
-     "logs": [
-      [
-       "2026-11-04",
-       0.33
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ],
-      [
-       "2026-11-10",
-       1.17
-      ]
-     ]
-    },
-    {
      "key": "AFVU-388",
      "project": "AFVU",
      "summary": "[Frontend] DGX GB300 at 2 SU shows 2.62 MW on Forge and on Grid, above either container",
@@ -847,106 +820,6 @@
       [
        "2026-11-10",
        0.75
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-389",
-     "project": "AFVU",
-     "summary": "[Frontend] Hall keeps Storage racks after Back, and they return on a rebuilt combination",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-06",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 2.25,
-     "logs": [
-      [
-       "2026-11-04",
-       0.33
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ],
-      [
-       "2026-11-06",
-       1.0
-      ],
-      [
-       "2026-11-10",
-       0.75
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-390",
-     "project": "AFVU",
-     "summary": "[Frontend] NVIDIA DSX POD at 2 SU shows 4.35 MW above the 4.00 MW container, and the storage cabinet has no bay",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-10",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.17,
-     "logs": [
-      [
-       "2026-11-05",
-       0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-391",
-     "project": "AFVU",
-     "summary": "[Frontend] Management step says this design has no out-of-band network",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-10",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 1.42,
-     "logs": [
-      [
-       "2026-11-04",
-       0.25
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ],
-      [
-       "2026-11-10",
-       1.0
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-393",
-     "project": "AFVU",
-     "summary": "[Frontend] DGX GB300 Scale step cites the GB300 RA for optics, storage and control counts that come from the DGX B300 RAs or a Uvation default",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-10",
-     "due": "2026-11-13",
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.67,
-     "logs": [
-      [
-       "2026-11-05",
-       0.17
-      ],
-      [
-       "2026-11-10",
-       0.5
       ]
      ]
     },
@@ -978,60 +851,6 @@
       [
        "2026-11-17",
        0.5
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-395",
-     "project": "AFVU",
-     "summary": "[Frontend] Scale step says \"NVIDIA reference size ... follows NVIDIA's reference design exactly\" for NVIDIA GB300 NVL72, a system the DGX SuperPOD RA does not certify",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-10",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.92,
-     "logs": [
-      [
-       "2026-11-04",
-       0.25
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ],
-      [
-       "2026-11-10",
-       0.5
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-396",
-     "project": "AFVU",
-     "summary": "[Frontend] Scale step gives two different server limits for an air-cooled DGX B300 build: \"at most 256 per build\" and \"at most 216 servers\"",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-03",
-     "resolved": "2026-11-10",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.67,
-     "logs": [
-      [
-       "2026-11-04",
-       0.25
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ],
-      [
-       "2026-11-10",
-       0.25
       ]
      ]
     },
@@ -1648,29 +1467,6 @@
       [
        "2026-11-05",
        0.17
-      ]
-     ]
-    },
-    {
-     "key": "AFVU-451",
-     "project": "AFVU",
-     "summary": "Plan: Modular and Nuclear AI Factory sites, with the approved site list and site choice in the configurator",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-05",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 0.67,
-     "logs": [
-      [
-       "2026-11-05",
-       0.17
-      ],
-      [
-       "2026-11-06",
-       0.5
       ]
      ]
     },
@@ -2721,6 +2517,20 @@
      "status": "To Do",
      "statusCat": "new",
      "created": "2026-12-07",
+     "resolved": null,
+     "due": null,
+     "assignee": "Anshul Bhargava",
+     "spentHours": 0.0,
+     "logs": []
+    },
+    {
+     "key": "AFVU-560",
+     "project": "AFVU",
+     "summary": "Genesis Titan scale panel does not update container count and first invoice at 18 SU",
+     "type": "Bug",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-12-08",
      "resolved": null,
      "due": null,
      "assignee": "Anshul Bhargava",
@@ -9036,10 +8846,10 @@
      "project": "AFVU",
      "summary": "GPU as a Service: record Rafay sign-in events for the GPU page's Activity tab",
      "type": "Story",
-     "status": "In Progress",
-     "statusCat": "indeterminate",
+     "status": "Done",
+     "statusCat": "done",
      "created": "2026-10-27",
-     "resolved": null,
+     "resolved": "2026-12-10",
      "due": "2026-11-16",
      "assignee": "Anshul Bhargava"
     },
@@ -9144,10 +8954,10 @@
      "project": "AFVU",
      "summary": "[Frontend] Staff CRM: teardown status per GPU as a Service subscription with a Retry button",
      "type": "Subtask",
-     "status": "In Progress",
-     "statusCat": "indeterminate",
+     "status": "Done",
+     "statusCat": "done",
      "created": "2026-10-29",
-     "resolved": null,
+     "resolved": "2026-12-10",
      "due": "2026-11-16",
      "assignee": "Ankit Sharma"
     },
@@ -9402,18 +9212,6 @@
      "resolved": "2026-11-12",
      "due": "2026-11-16",
      "assignee": "Yash Janeshwar"
-    },
-    {
-     "key": "AFVU-325",
-     "project": "AFVU",
-     "summary": "[Frontend] Portal (next-fe) consumer contracts for the most-called CRM routes, published from the pipeline",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-29",
-     "resolved": "2026-11-10",
-     "due": "2026-11-15",
-     "assignee": "Aman prakash"
     },
     {
      "key": "AFVU-326",
@@ -9760,18 +9558,6 @@
      "statusCat": "done",
      "created": "2026-11-05",
      "resolved": "2026-11-12",
-     "due": null,
-     "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "AFVU-451",
-     "project": "AFVU",
-     "summary": "Plan: Modular and Nuclear AI Factory sites, with the approved site list and site choice in the configurator",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-05",
-     "resolved": "2026-11-05",
      "due": null,
      "assignee": "Anshul Bhargava"
     },
@@ -14940,8 +14726,8 @@
      "project": "UC",
      "summary": "Design & technical spec — journey-view timeline UI wireframe",
      "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-12-15",
@@ -14952,8 +14738,8 @@
      "project": "UC",
      "summary": "Implementation — journey-view timeline build",
      "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-12-15",
@@ -15084,8 +14870,8 @@
      "project": "UC",
      "summary": "QA & validation — support boundary & handoff readiness test pass",
      "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2027-03-31",
@@ -15612,8 +15398,8 @@
      "project": "UC",
      "summary": "Per-visitor journey view — chronological pages, intents & products",
      "type": "Story",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-12-15",
@@ -15899,54 +15685,6 @@
      "assignee": "Razvan Dumitrasconiu"
     },
     {
-     "key": "VTN-2031",
-     "project": "VTN",
-     "summary": "Invoice redesign and updates",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-10",
-     "resolved": "2026-11-10",
-     "due": "2026-11-06",
-     "assignee": "Razvan Dumitrasconiu"
-    },
-    {
-     "key": "VTN-2032",
-     "project": "VTN",
-     "summary": "NVIDIA DSX Pod design",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-10",
-     "resolved": "2026-11-10",
-     "due": "2026-11-06",
-     "assignee": "a.kaushal"
-    },
-    {
-     "key": "VTN-2033",
-     "project": "VTN",
-     "summary": "Review and comments on system emails",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-10",
-     "resolved": "2026-11-10",
-     "due": "2026-11-06",
-     "assignee": "Raluca Conea"
-    },
-    {
-     "key": "VTN-2034",
-     "project": "VTN",
-     "summary": "Gather all system emails from Marketplace",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-10",
-     "resolved": "2026-11-10",
-     "due": "2026-11-11",
-     "assignee": "a.kaushal"
-    },
-    {
      "key": "VTN-2035",
      "project": "VTN",
      "summary": "Dev overview and feedback for system emails",
@@ -15963,24 +15701,12 @@
      "project": "VTN",
      "summary": "USP V1 2025 file cleanup",
      "type": "Task",
-     "status": "In Progress",
-     "statusCat": "indeterminate",
-     "created": "2026-11-10",
-     "resolved": null,
-     "due": "2026-11-27",
-     "assignee": "Raluca Conea"
-    },
-    {
-     "key": "VTN-2037",
-     "project": "VTN",
-     "summary": "Marketing website handoff",
-     "type": "Task",
      "status": "Done",
      "statusCat": "done",
      "created": "2026-11-10",
-     "resolved": "2026-11-10",
-     "due": "2026-11-10",
-     "assignee": "Ivan Divjakovic"
+     "resolved": "2026-12-10",
+     "due": "2026-11-27",
+     "assignee": "Raluca Conea"
     },
     {
      "key": "VTN-2038",
@@ -15993,30 +15719,6 @@
      "resolved": "2026-11-12",
      "due": "2026-11-10",
      "assignee": "Raluca Conea"
-    },
-    {
-     "key": "VTN-2039",
-     "project": "VTN",
-     "summary": "Responsive for checkout flow and request a quote",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-10",
-     "resolved": "2026-11-10",
-     "due": "2026-11-09",
-     "assignee": "Valeriia"
-    },
-    {
-     "key": "VTN-2040",
-     "project": "VTN",
-     "summary": "Purchase order updates",
-     "type": "Task",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-10",
-     "resolved": "2026-11-10",
-     "due": "2026-11-06",
-     "assignee": "Milica Stojkovic"
     },
     {
      "key": "VTN-2041",

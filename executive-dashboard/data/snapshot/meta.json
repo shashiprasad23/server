@@ -1,5 +1,5 @@
 {
- "snapshotDate": "2026-12-09",
+ "snapshotDate": "2026-12-10",
  "site": "uvation-devops.atlassian.net",
  "projectsVisible": 20,
  "queries": {
@@ -8,11 +8,11 @@
   "register": "summary ~ Risk|Dependency"
  },
  "counts": {
-  "issuesUpdated30d": 1175,
-  "openAllTime": 1593,
-  "worklogIssues": 318,
-  "worklogEntries": 763,
+  "issuesUpdated30d": 1169,
+  "openAllTime": 1553,
+  "worklogIssues": 323,
+  "worklogEntries": 774,
   "registerItems": 18,
-  "expectedIssues": 1175
+  "expectedIssues": 1169
  }
 }

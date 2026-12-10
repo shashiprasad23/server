@@ -4056,5 +4056,72 @@
     "openBugs": 7
    }
   }
+ },
+ {
+  "date": "2026-12-10",
+  "window": "26 Nov\u20139 Dec",
+  "issuesMoved30": 1169,
+  "closed30": 717,
+  "closedWindow": 264,
+  "pastDue": 322,
+  "hours": 1245.8,
+  "registerRed": 1,
+  "programmes": {
+   "MT": {
+    "closed30": 186,
+    "pastDue": 13,
+    "openBugs": 2
+   },
+   "MR": {
+    "closed30": 170,
+    "pastDue": 34,
+    "openBugs": 1
+   },
+   "USP": {
+    "closed30": 102,
+    "pastDue": 80,
+    "openBugs": 30
+   },
+   "UC": {
+    "closed30": 105,
+    "pastDue": 103,
+    "openBugs": 0
+   },
+   "PULSE": {
+    "closed30": 0,
+    "pastDue": 0,
+    "openBugs": 0
+   },
+   "ATLAS": {
+    "closed30": 45,
+    "pastDue": 25,
+    "openBugs": 0
+   },
+   "ID": {
+    "closed30": 19,
+    "pastDue": 6,
+    "openBugs": 3
+   },
+   "REW": {
+    "closed30": 0,
+    "pastDue": 1,
+    "openBugs": 0
+   },
+   "SUP": {
+    "closed30": 0,
+    "pastDue": 0,
+    "openBugs": 0
+   },
+   "IN": {
+    "closed30": 73,
+    "pastDue": 27,
+    "openBugs": 0
+   },
+   "DM": {
+    "closed30": 17,
+    "pastDue": 34,
+    "openBugs": 8
+   }
+  }
  }
 ]
