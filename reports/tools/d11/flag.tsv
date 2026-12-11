@@ -1,0 +1,22 @@
+DUE	AFVU-214	In Progress	Anshul Bhargava	2026-10-30				GPU as a Service hardening, quality gates and release: reconciliation, security tests, runbook, switch-on plan
+DUE	AFVU-259	In Progress	Anshul Bhargava	2026-11-16				GPU as a Service: teardown when a subscription is cancelled or expires (30-day data window)
+DUE	AFVU-260	In Progress	Anshul Bhargava	2026-11-16				GPU as a Service: invoice GPU-hours above the Pay as you go minimum on the next monthly invoice
+DUE	AFVU-352	In Progress	Anshul Bhargava	2026-11-13				NVIDIA DSX POD: live on AppTest at a $1M test price; real price, QA and later rule sync left
+DUE	AFVU-505	In Progress	Yash Janeshwar	2026-11-30				[S2][P2] Join Meeting Button Is Missing in Meeting Update and Booking Emails
+DUE	UC-45	UAT	Ankit Saxena	2026-11-04				Implementation — in-chat RFQ flow & CRM integration
+DUE	UC-46	UAT	Ankit Saxena	2026-11-13				QA & validation — RFQ CRM record creation & confirmation reliability
+DUE	UC-88	UAT	Ankit Saxena	2026-11-11				Design & technical spec — live-join transcript continuity
+DUE	UC-89	UAT	Ankit Saxena	2026-11-13				Integration & security review — dashboard-to-Teams join handshake
+DUE	UC-409	UAT	Ankit Saxena	2026-11-03				Implementation — CSM Teams Admin Dashboard APIs
+DUE	UC-410	UAT	Ankit Saxena	2026-11-05				QA & validation — CSM Teams Admin Dashboard API functionality & reliability
+DUE	UC-411	UAT	Ankit Saxena	2026-11-04				Design & technical spec — CSM Teams Admin Dashboard API architecture & contracts
+DUE	UC-412	UAT	Ankit Saxena	2026-11-06				Integration & security review — CSM Teams Admin Dashboard authentication & access control
+DUE	MR-1557	UAT Testing	Kunal Jangid	2026-11-30				Implement design updates for existing pages
+DUE	MR-1564	Ready for Prod	Kunal Jangid	2026-11-30				Resolving Bugs as per Document provided by design Team
+DUE	MR-1560	Ready for Prod	Vishnu kumar yadav	2026-11-19				Update Kemi page content as per Figma
+DUE	MR-1561	Ready for Prod	Vishnu kumar yadav	2026-11-20				Update About Us page content as per Figma
+DUE	MR-1562	Ready for Prod	Vishnu kumar yadav	2026-11-20				Update Contact Us page content as per Figma
+DUE	MR-1563	Ready for Prod	Vishnu kumar yadav	2026-11-20				Update Careers page content as per Figma
+DUE	MR-1653	Dev	Vishnu kumar yadav	2026-12-03				Update Video Assets in CMS as per Design Team
+DUE	MT-1886	In Progress	Naveen Jangid	2026-12-04				RMA flow update design
+DUE	MR-1658	Dev	Vishnu kumar yadav	2026-12-10				Update case study content
