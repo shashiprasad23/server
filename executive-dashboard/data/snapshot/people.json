@@ -1,5 +1,5 @@
 {
- "snapshotDate": "2026-12-10",
+ "snapshotDate": "2026-12-11",
  "people": [
   {
    "name": "Anshul Bhargava",
@@ -1007,33 +1007,6 @@
      "logs": []
     },
     {
-     "key": "AFVU-413",
-     "project": "AFVU",
-     "summary": "[Frontend] Scale step says \"NVIDIA reference size ... follows NVIDIA's reference design exactly\" for the Vera Rubin NVL72 OEM-integrated and Supermicro racks, which the DGX Vera Rubin RA does not certify",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-04",
-     "resolved": "2026-11-11",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 1.42,
-     "logs": [
-      [
-       "2026-11-04",
-       0.25
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ],
-      [
-       "2026-11-11",
-       1.0
-      ]
-     ]
-    },
-    {
      "key": "AFVU-415",
      "project": "AFVU",
      "summary": "[Frontend] DGX Rubin NVL8 Scale step says it follows NVIDIA's reference design exactly at 2 units, but only the 24 InfiniBand switches are published there; the other counts are scaled from the 8-unit table",
@@ -1083,37 +1056,6 @@
      "assignee": "Anshul Bhargava",
      "spentHours": 0.0,
      "logs": []
-    },
-    {
-     "key": "AFVU-419",
-     "project": "AFVU",
-     "summary": "[Frontend] Network step selects the InfiniBand design for NVIDIA GB300 NVL72 although it says \"Not NVIDIA-certified on this design\"; the Enterprise Spectrum-X design is not marked as the one that covers OEM racks",
-     "type": "Bug",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-04",
-     "resolved": "2026-11-11",
-     "due": null,
-     "assignee": "Anshul Bhargava",
-     "spentHours": 1.42,
-     "logs": [
-      [
-       "2026-11-04",
-       0.25
-      ],
-      [
-       "2026-11-05",
-       0.17
-      ],
-      [
-       "2026-11-11",
-       0.5
-      ],
-      [
-       "2026-11-11",
-       0.5
-      ]
-     ]
     },
     {
      "key": "AFVU-420",
@@ -2547,6 +2489,62 @@
      "created": "2026-12-09",
      "resolved": null,
      "due": "2026-12-15",
+     "assignee": "Anshul Bhargava",
+     "spentHours": 0.0,
+     "logs": []
+    },
+    {
+     "key": "AFVU-562",
+     "project": "AFVU",
+     "summary": "Architect Scale step shows stale 1-unit first invoice ($30.23M) for 18-unit DGX B300 build",
+     "type": "Bug",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-12-10",
+     "resolved": null,
+     "due": null,
+     "assignee": "Anshul Bhargava",
+     "spentHours": 0.0,
+     "logs": []
+    },
+    {
+     "key": "AFVU-563",
+     "project": "AFVU",
+     "summary": "Genesis Aether container count mismatch on 18-unit DGX B300 build (1 on Scale, 18 on Review for 324 racks)",
+     "type": "Bug",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-12-10",
+     "resolved": null,
+     "due": null,
+     "assignee": "Anshul Bhargava",
+     "spentHours": 0.0,
+     "logs": []
+    },
+    {
+     "key": "AFVU-564",
+     "project": "AFVU",
+     "summary": "Order this design button is disabled on Nuclear Genesis Aether review at 16 SU",
+     "type": "Bug",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-12-11",
+     "resolved": null,
+     "due": null,
+     "assignee": "Anshul Bhargava",
+     "spentHours": 0.0,
+     "logs": []
+    },
+    {
+     "key": "AFVU-565",
+     "project": "AFVU",
+     "summary": "Genesis Aether scale panel stays on 1 SU counts at 16 SU",
+     "type": "Bug",
+     "status": "To Do",
+     "statusCat": "new",
+     "created": "2026-12-11",
+     "resolved": null,
+     "due": null,
      "assignee": "Anshul Bhargava",
      "spentHours": 0.0,
      "logs": []
@@ -9082,18 +9080,6 @@
      "assignee": "r.jaiswal"
     },
     {
-     "key": "AFVU-314",
-     "project": "AFVU",
-     "summary": "[Backend] Build plan notification conditions and templates, then switch BUILD_PLAN_NOTIFICATIONS_ENABLED on",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-29",
-     "resolved": "2026-11-11",
-     "due": "2026-11-16",
-     "assignee": "Yash Janeshwar"
-    },
-    {
      "key": "AFVU-315",
      "project": "AFVU",
      "summary": "[Frontend] Build progress card shows the real updates list (up to five, with the day of each)",
@@ -9466,18 +9452,6 @@
      "assignee": "Anshul Bhargava"
     },
     {
-     "key": "AFVU-368",
-     "project": "AFVU",
-     "summary": "[Backend] Notification service: map the meeting_minutes email to its SendGrid template, then switch the minutes email on",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-11-02",
-     "resolved": "2026-11-11",
-     "due": null,
-     "assignee": "Yash Janeshwar"
-    },
-    {
      "key": "AFVU-369",
      "project": "AFVU",
      "summary": "[QA] Book a Meeting end to end on AppTest: book, move, cancel, arrange, hand over, outside attendees, switch on/off and minutes",
@@ -9764,18 +9738,6 @@
      "resolved": "2026-11-22",
      "due": "2026-11-20",
      "assignee": "Anshul Bhargava"
-    },
-    {
-     "key": "IN-1141",
-     "project": "IN",
-     "summary": "Design AKS-hosted Azure DevOps agent architecture",
-     "type": "Subtask",
-     "status": "Done",
-     "statusCat": "done",
-     "created": "2026-10-01",
-     "resolved": "2026-10-08",
-     "due": "2026-10-15",
-     "assignee": "k.kishore"
     },
     {
      "key": "MR-1073",
@@ -14762,8 +14724,8 @@
      "project": "UC",
      "summary": "QA & validation — journey-view chronology testing",
      "type": "Subtask",
-     "status": "To Do",
-     "statusCat": "new",
+     "status": "IN PROGRESS",
+     "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
      "due": "2026-12-15",
@@ -14786,7 +14748,7 @@
      "project": "UC",
      "summary": "Design & technical spec — canned response templates & routing rules",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
@@ -14798,7 +14760,7 @@
      "project": "UC",
      "summary": "Implementation — canned response library & handoff routing",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
@@ -14810,7 +14772,7 @@
      "project": "UC",
      "summary": "Integration & security review — routing rule access control",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
@@ -14822,7 +14784,7 @@
      "project": "UC",
      "summary": "QA & validation — canned response & routing test pass",
      "type": "Subtask",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
@@ -15362,7 +15324,7 @@
      "project": "UC",
      "summary": "Handoff queue canned responses & business-hours routing rules",
      "type": "Story",
-     "status": "IN PROGRESS",
+     "status": "In Dev",
      "statusCat": "indeterminate",
      "created": "2026-08-13",
      "resolved": null,
